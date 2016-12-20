@@ -1,7 +1,7 @@
 ### Part 1: Getting Started
 _Part 1 in a Series on RDN-Boost_
 
-by: [Alexander L. Hayes](https://github.iu.edu/hayesall/)
+by: Alexander L. Hayes
 
 Like many things in computer science, usually the best way to learn something is by doing it. Feel free to download a copy of this repository and follow along with this guide!
 
