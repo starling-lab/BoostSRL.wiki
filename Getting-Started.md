@@ -179,17 +179,17 @@ First it finds parentOf(A,B):
 
 _"fathers are parents"_
 
-![first learned tree, showing that fathers are probably parents](https://github.iu.edu/hayesall/RDN-Boost-Tutorial/blob/master/images/WILLTreeFor_fatherOf0.png "first learned tree, showing that fathers are probably parents")
+![first learned tree, showing that fathers are probably parents](https://github.com/boost-starai/tutorial-images/blob/master/images/WILLTreeFor_fatherOf0.png "first learned tree, showing that fathers are probably parents")
 
 Next, if the person is male (1=true), they are also more likely to be a father:
 
 _"fathers are male"_
 
-![tenth learned tree, we've built on the error of the previous models, so now we show that fathers are probably male](https://github.iu.edu/hayesall/RDN-Boost-Tutorial/blob/master/images/WILLTreeFor_fatherOf9.png "tenth learned tree, we've built on the error of the previous models, so now we show that fathers are probably male")
+![tenth learned tree, we've built on the error of the previous models, so now we show that fathers are probably male](https://github.com/boost-starai/tutorial-images/blob/master/images/WILLTreeFor_fatherOf9.png "tenth learned tree, we've built on the error of the previous models, so now we show that fathers are probably male")
 
 Each tree builds on the error of the previous tree. By combining the trees the model learned, we can see the decision the model finds most accurate.
 
-![trees one through ten, combined](https://github.iu.edu/hayesall/RDN-Boost-Tutorial/blob/master/images/CombinedTreesfatherOf.png "trees one through ten, combined")
+![trees one through ten, combined](https://github.com/boost-starai/tutorial-images/blob/master/images/CombinedTreesfatherOf.png "trees one through ten, combined")
 
 This tree shows that fatherOf(D,E) is most likely to be true when _D_ is the parent of _E_, and _D_ is also male.
 
