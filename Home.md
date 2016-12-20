@@ -9,7 +9,6 @@ Current learning approaches for RDNs learn a single probability tree per random 
 
 **Extending RDN-Boost**
   1. [Knowledge-based Probabilistic Logic Learning](wiki/Knowledge-based-Probabilistic-Logic-Learning)
-  2. [Regression](wiki/Regression)
 
 **Datasets**
   1. Coming soon
