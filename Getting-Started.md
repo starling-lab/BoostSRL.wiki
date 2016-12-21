@@ -56,27 +56,28 @@ Note that the ChildrenOf and SiblingOf are multi-arity relations and hence can h
 
   | Name(x) | Sex(x) | ChildrenOf(x) | SiblingOf(x) | FatherOf(x)
   :---:|:---:|:---:|:---:|:---:
-  Mrs. Bennet | Female | [Elizabeth, Jane] | 0 | ?
-  Mr. Bennet | Male | [Elizabeth, Jane] | 0 | ?
-  Mr. Lucas | Male | [Charlotte] | 0 | ?
-  Lady Lucas | Female | [Charlotte] | 0 | ?
-  Elizabeth | Female | 0 | [Jane] | ?
-  Jane | Female | 0 | [Elizabeth] | ?
-  Charlotte | Female | 0 | 0 | ?
-  Darcy | Male | 0 | 0 | ?
+  Mrs. Bennet | Female | [Elizabeth, Jane] | - | ?
+  Mr. Bennet | Male | [Elizabeth, Jane] | - | ?
+  Mr. Lucas | Male | [Charlotte] | - | ?
+  Lady Lucas | Female | [Charlotte] | - | ?
+  Elizabeth | Female | - | [Jane] | ?
+  Jane | Female | - | [Elizabeth] | ?
+  Charlotte | Female | - | - | ?
+  Darcy | Male | - | - | ?
 
-  * We'll start by labeling some positive and negative examples:
 <!--
+  * We'll start by labeling some positive and negative examples:
+
   | Name(x) | Sex(x) | ParentOf(y) | SiblingOf(y) | FatherOf(y) | Positive/Negative
   :---:|:---:|:---:|:---:|:---:|:---:
-  Mrs. Bennet | Female | [Elizabeth, Jane] | 0 | 0 | Positive
-  Mr. Bennet | Male | [Elizabeth, Jane] | 0 | [Elizabeth, Jane] | Positive
-  Mr. Lucas | Male | [Charlotte] | 0 | [Charlotte] | Positive
-  Lady Lucas | Female | [Charlotte] | 0 | [Charlotte] | Negative
-  Elizabeth | Female | 0 | [Jane] | [Charlotte] | Negative
-  Jane | Female | 0 | [Elizabeth] | 0 | Positive
-  Charlotte | Female | 0 | 0 | [Jane] | Negative
-  Darcy | Male | 0 | 0 | [Mr. Bennet] | Negative
+  Mrs. Bennet | Female | [Elizabeth, Jane] | - | - | Positive
+  Mr. Bennet | Male | [Elizabeth, Jane] | - | [Elizabeth, Jane] | Positive
+  Mr. Lucas | Male | [Charlotte] | - | [Charlotte] | Positive
+  Lady Lucas | Female | [Charlotte] | - | [Charlotte] | Negative
+  Elizabeth | Female | - | [Jane] | [Charlotte] | Negative
+  Jane | Female | - | [Elizabeth] | - | Positive
+  Charlotte | Female | - | - | [Jane] | Negative
+  Darcy | Male | - | - | [Mr. Bennet] | Negative
 -->
 [Table of Contents](#table-of-contents) - [Wiki](Home)
 
@@ -89,15 +90,15 @@ Once we have the high-level idea of what these relationships look like, the next
 A key difference to standard Prolog systems is that our system makes a restrictive assumption - no function symbols. We only handle predicate (boolean) symbols for ease of learning. However, note that a n-valued function can be represented using n different binary predicates with a mutual exclusive constraint. 
 
 A few things to consider during the transition:
-  1. 'Name' is an identifier. If you are familiar with database systems, it is the primary\.
+  1. 'Name' is an identifier.
   2. 'Sex' is assumed to be either male or female, so we can simplify by making it a True/False value.
-  3. parentOf, siblingOf, and fatherOf are binary relations, i.e., they encode the relation between two people (e.g. parentOf(jane,mrbennet), denotes that Mr. Bennet is the parent of Jane)
+  3. childof, siblingof, and fatherof are binary relations, i.e., they encode the relation between two people (e.g. childof(mrbennet,jane), denotes that Jane is the parent of Mr. Bennet)
 
-The target we want to learn is _FatherOf(x,y)_. To learn this rule, the algorithm learns a decision tree that most effectively splits the positive and negative examples. This example is fairly small, and hence a single tree should suffice. However, for more complex problems we need more trees to learn a robust model. In most of our experiments, we use at least 20 trees. 
+The target we want to learn is _fatherof(x,y)_. To learn this rule, the algorithm learns a decision tree that most effectively splits the positive and negative examples. This example is fairly small, and hence a single tree should suffice. However, for more complex problems we need more trees to learn a robust model. In most of our experiments, we use at least 20 trees. 
 
 > _Positive Examples_ [View](https://github.iu.edu/hayesall/RDN-Boost-Tutorial/blob/master/FatherTest/train/train_pos.txt)
   
-  ```bash
+  ```text
   fatherOf(mrbennet,elizabeth).
   fatherOf(mrbennet,jane).
   fatherOf(mrlucas,charlotte).
@@ -105,7 +106,7 @@ The target we want to learn is _FatherOf(x,y)_. To learn this rule, the algorith
 
 > _Negative Examples_ [View](https://github.iu.edu/hayesall/RDN-Boost-Tutorial/blob/master/FatherTest/train/train_neg.txt)
   
-  ```bash
+  ```text
   fatherOf(mrsbennet,elizabeth).
   fatherOf(mrlucas,elizabeth).
   fatherOf(mrslucas,charlotte).
@@ -126,7 +127,7 @@ The target we want to learn is _FatherOf(x,y)_. To learn this rule, the algorith
 
 > _Facts_ [View](https://github.iu.edu/hayesall/RDN-Boost-Tutorial/blob/master/FatherTest/train/train_facts.txt)
   
-  ```bash
+  ```text
   male(mrsbennet,0).
   male(mrbennet,1).
   male(mrlucas,1).
@@ -156,21 +157,15 @@ There's one more piece we need: the _background_.
 > _background_ [View](FatherTest/father_bk.txt)
 
   ```bash
-  setParam: loadAllBasicModes=false.
-  setParam: loadAllLibraries=false.
+  // Parameters
   setParam: maxTreeDepth=3.
   setParam: nodeSize=1.
   setParam: numOfClauses=4.
-  setParam: numOfCycles=5.
-  setParam: miniLCTree=10.
-  setParam: incrLCTree=2.
-  
-  importLibrary: listsInLogic.
-  
-  mode: male(+name,#val).
-  mode: parentOf(+name,-name).
-  mode: siblingOf(+name,-name).
-  mode: fatherOf(+name,-name).
+  // Modes
+  mode: male(+name).
+  mode: childof(+name,+name).
+  mode: siblingof(+name,-name).
+  mode: fatherOf(+name,+name).
   ```
 
 Enter the directory and run the jar file to train the model.
@@ -207,23 +202,23 @@ _Technically_ we're querying a model for an answer here, but we'll call it the t
 
 1. We have a new set of data, and we want to know about the _FatherOf(y)_ relationship:
 
-  | Name(x) | Sex(x) | ParentOf(y) | SiblingOf(y) | FatherOf(y)
+  | Name(x) | Sex(x) | ChildOf(y) | SiblingOf(y) | FatherOf(y)
   :---:|:---:|:---:|:---:|:---:
-  James Potter | Male | [Harry] | 0 | ?
-  Lily Potter | Female | [Harry] | 0 | ?
-  Harry | Male | 0 | 0 | ?
-  Mr. Granger | Male | [Hermione] | 0 | ?
-  Mrs. Granger | Female | [Hermione] | 0 | ?
-  Hermione | Female | 0 | 0 | ?
-  Lucius Malfoy | Male | [Draco] | 0 | ?
-  Narcissa Malfoy | Female | [Draco] | 0 | ?
-  Draco | Male | 0 | 0 | ?
+  James Potter | Male | [Harry] | - | ?
+  Lily Potter | Female | [Harry] | - | ?
+  Harry | Male | - | - | ?
+  Mr. Granger | Male | [Hermione] | - | ?
+  Mrs. Granger | Female | [Hermione] | - | ?
+  Hermione | Female | - | - | ?
+  Lucius Malfoy | Male | [Draco] | - | ?
+  Narcissa Malfoy | Female | [Draco] | - | ?
+  Draco | Male | - | - | ?
 
 2. Outline the facts and "positive examples" to test:
 
   > _Facts_ [View](https://github.iu.edu/hayesall/RDN-Boost-Tutorial/blob/master/FatherTest/test/test_facts.txt)
 
-    ```bash
+    ```text
     male(mrgranger,1).
     male(mrsgranger,0).
     male(hermione,0).
@@ -245,7 +240,7 @@ _Technically_ we're querying a model for an answer here, but we'll call it the t
 
   In this case, we'll only add the examples we want to test.
 
-  ```bash
+  ```text
   fatherOf(jamespotter,harrypotter)
   fatherOf(lilypotter,harrypotter)
   fatherOf(narcissamalfoy,dracomalfoy)
@@ -264,7 +259,7 @@ _Technically_ we're querying a model for an answer here, but we'll call it the t
 
   The results will look something like this:
 
-  ```bash
+  ```text
   fatherOf(jamespotter, harrypotter) 0.8515650320107754
   fatherOf(lilypotter, harrypotter) 0.6183976863961023
   fatherOf(narcissamalfoy, dracomalfoy) 0.6183976863961023
