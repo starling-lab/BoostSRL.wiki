@@ -77,7 +77,7 @@ Note that the ChildrenOf and SiblingOf are multi-arity relations and hence can h
   Jane | Female | 0 | [Elizabeth] | 0 | Positive
   Charlotte | Female | 0 | 0 | [Jane] | Negative
   Darcy | Male | 0 | 0 | [Mr. Bennet] | Negative
---!>
+-->
 [Table of Contents](#table-of-contents) - [Wiki](Home)
 
 ---
