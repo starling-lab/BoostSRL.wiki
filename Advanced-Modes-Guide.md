@@ -1,1 +1,1 @@
-# Advanced Modes Guide
+## Part 6 in a Series on BoostSRL
