@@ -1,4 +1,4 @@
-### Part 1 in a Series on RDN-Boost
+# Part 1 in a Series on BoostSRL
 
 by: Alexander L. Hayes, Sriraam Natarajan
 
@@ -6,7 +6,7 @@ Like many things in computer science, usually the best way to learn something is
 
 ---
 
-##### Table of Contents:
+### Table of Contents:
 
 1. [Background](#background)
 2. [Setup](#setup)
@@ -19,7 +19,7 @@ Previous Page - [Wiki](Home) - Next Page
 
 ---
 
-##### Background
+### Background
 
 _Prerequisites:_
   1. some programming experience is recommended
@@ -34,7 +34,7 @@ At its core, this is a brief "Inductive Logic Programming" (ILP) tutorial. Howev
 
 ---
 
-##### Setup as Tables
+### Setup as Tables
 
   * Suppose we have data about some people and some of their relationships. (we'll refer to this information as "facts," more on that later)
 
@@ -82,7 +82,7 @@ Note that the ChildrenOf and SiblingOf are multi-arity relations and hence can h
 
 ---
 
-##### From Tables to First-order Predicate Logic Notation
+### From Tables to First-order Predicate Logic Notation
 
 Once we have the high-level idea of what these relationships look like, the next step is to convert this into predicate logic format. This is the standard format for most Prolog-based systems but based on feedback from the users of the previous version, we provide a more detailed tutorial on its construction. However, we recommend that a script be used for this automatic construction.
 
@@ -144,7 +144,7 @@ The target we want to learn is _fatherof(x,y)_. To learn this rule, the algorith
 
 ---
 
-##### Training a Model
+### Training a Model
 
 There's one more piece we need: the _background_.
 
@@ -190,7 +190,7 @@ This tree shows that fatherOf(D,E) is most likely to be true when _D_ is the par
 
 ---
 
-##### Testing a Model
+### Testing a Model
 
 _Technically_ we're querying a model for an answer here, but we'll call it the testing phase.
 
@@ -318,7 +318,7 @@ _Technically_ we're querying a model for an answer here, but we'll call it the t
 
 ---
 
-##### Evaluating Results
+### Evaluating Results
 
 1. Your first question is probably: "Why is there a 61% chance that Lily is Harry's father?"
 2. Your second question might be: "Why is there only an 85% chance that James is Harry's father?"
