@@ -4,6 +4,8 @@ by: Alexander L. Hayes, Sriraam Natarajan
 
 Like many things in computer science, usually the best way to learn something is by doing it. Feel free to download a copy of this repository and follow along with this guide!
 
+Previous Page - [Wiki](Home) - [Next Page](File-Structure)
+
 ---
 
 ### Table of Contents:
@@ -14,8 +16,6 @@ Like many things in computer science, usually the best way to learn something is
 4. [Training a Model](#training-a-model)
 5. [Testing a model](#testing-a-model)
 6. [Evaluating Results](#evaluating-results)
-
-Previous Page - [Wiki](Home) - [Next Page](File-Structure)
 
 ---
 
