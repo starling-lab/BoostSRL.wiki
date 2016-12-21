@@ -52,13 +52,15 @@ Linux/Mac:
   `unzip CiteSeer.zip`
 
 2. If you're using a jar file:
-
+  
   `mv (jar file) CiteSeer/`
-
+  
   Learning:
+  
   `java -jar BoostSRL.jar -l -train train/ -target infield_fauthor,infield_ftitle,infield_fvenue -trees 10`
-
+  
   Inference:
+  
   `java -jar BoostSRL.jar -i -test test/ -models train/models/ -target infield_fauthor,infield_ftitle,infield_fvenue -trees 10`
 
 Windows:
