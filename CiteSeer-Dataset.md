@@ -1,5 +1,7 @@
 ### Dataset 1: CiteSeer
 
+All Datasets: [boost-starai/Datasets](https://github.com/boost-starai/Datasets)
+
 by: Nandini Ramanan, Alexander L. Hayes
 
 ---
@@ -23,7 +25,9 @@ Previous Page - [Wiki](Home) - Next Page
 
 ##### Download
 
-(link to the dataset repository, I think you can create a download link by linking directly to a zip file -Alexander)
+Download: [CiteSeer.zip](https://github.com/boost-starai/Datasets/blob/master/CiteSeer/CiteSeer.zip?raw=true) (2.28 MB)
+
+md5sum: 49ef2996558159ef3432bdb4c215f243
 
 [Table of Contents](#table-of-contents) - [Wiki](Home)
 
