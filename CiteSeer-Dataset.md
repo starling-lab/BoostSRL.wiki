@@ -37,6 +37,8 @@ sha256sum: a1bb92419f7641761e7c4eec1384c90b3386a7d2ea388d7fb2d72a335bb9a218
 
 ##### Setup
 
+Linux/Mac:
+
 1. Unzip CiteSeer.zip
   
   `unzip CiteSeer.zip`
@@ -45,7 +47,13 @@ sha256sum: a1bb92419f7641761e7c4eec1384c90b3386a7d2ea388d7fb2d72a335bb9a218
 
   `mv (jar file) CiteSeer/`
 
-  `java -jar BoostSRL.jar -l -train train/ -target infield_fauthor,infield_ftitle,infield_fvenue -trees 10`
+  Learning: `java -jar BoostSRL.jar -l -train train/ -target infield_fauthor,infield_ftitle,infield_fvenue -trees 10`
+
+  Inference: `java -jar BoostSRL.jar -i -test test/ -models train/models/ -target infield_fauthor,infield_ftitle,infield_fvenue -trees 10`
+
+Windows:
+
+
 
 [Table of Contents](#table-of-contents) - [Wiki](Home)
 
