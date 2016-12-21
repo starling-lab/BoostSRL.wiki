@@ -1,8 +1,7 @@
-**Relational Dependency Networks (RDNs)** are graphical models that extend dependency networks to relational domains where the joint probability distribution over the variables is approximated as a product of conditional distributions. This higher expressiveness, however, comes at the expense of a more complex model-selection problem: an unbounded number of relational abstraction levels might need to be explored.
+BoostSRL (Boosting for Statistical Relational Learning) is a gradient-boosting based approach to learning different types of SRL models. As with the standard gradient-boosting approach, our approach turns the model learning problem to learning a sequence of regression models. The key difference to the standard approaches is that we learn relational regression models i.e., regression models that operate on relational data. We assume the data in a predicate logic format and the output are essentially first-order regression trees where the inner nodes contain conjunctions of logical predicates. For more details on the models and the algorithm, we refer to our book on this topic.
 
-Current learning approaches for RDNs learn a single probability tree per random variable, but **RDN-Boost** learns a series of relational function-approximation problems using gradient-based boosting. In doing so, one can easily induce highly complex features over several iterations and quickly estimate an expressive model.
+Sriraam Natarajan, Tushar Khot, Kristian Kersting and Jude Shavlik, Boosted Statistical Relational Learners: From Benchmarks to Data-Driven Medicine . SpringerBriefs in Computer Science, ISBN: 978-3-319-13643-1, 2015 
 
----
 
 **Starting out with RDN-Boost**
   1. [Getting Started](wiki/Getting-Started)
