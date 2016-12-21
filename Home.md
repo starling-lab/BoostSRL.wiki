@@ -11,8 +11,13 @@ Sriraam Natarajan, Tushar Khot, Kristian Kersting and Jude Shavlik, Boosted Stat
   6. [Advanced Modes Guide](wiki/Advanced-Modes-Guide)
 
 **Extending RDN-Boost**
-  1. [Knowledge-based Probabilistic Logic Learning](wiki/Knowledge-based-Probabilistic-Logic-Learning)
-  2. [Regression](wiki/Regression)
+  1. Default (RDN-Boost)
+  2. MLN-Boost
+  3. [Regression](wiki/Regression)
+  4. Soft Margin
+  5. [Learning with Advice](wiki/Knowledge-based-Probabilistic-Logic-Learning)
+  6. Approximate Counting
+  7. One-class Classification
 
 **Datasets**
   1. IMDB
