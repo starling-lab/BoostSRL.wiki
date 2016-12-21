@@ -11,4 +11,10 @@ Current learning approaches for RDNs learn a single probability tree per random 
   1. [Knowledge-based Probabilistic Logic Learning](wiki/Knowledge-based-Probabilistic-Logic-Learning)
 
 **Datasets**
-  1. Coming soon
+  1. IMDB
+  2. Cora
+  3. uw_cse
+  4. citeseer
+  5. webkb
+  6. toy_cancer
+  7. Boston Housing
