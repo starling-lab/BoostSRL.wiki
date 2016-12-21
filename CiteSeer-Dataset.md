@@ -11,6 +11,7 @@ by: Nandini Ramanan, Alexander L. Hayes
 1. [Overview](#overview)
 2. [Download](#download)
 3. [Setup](#setup)
+4. [Background](#background.txt)
 
 Previous Page - [Wiki](Home) - Next Page
 
@@ -19,6 +20,12 @@ Previous Page - [Wiki](Home) - Next Page
 ##### Overview
 
 "CiteSeer" is a relational dataset of publication citations for [Alchemy](https://alchemy.cs.washington.edu/), the original dataset is available on [their website](https://alchemy.cs.washington.edu/data/citeseer/). This version has modifications to work with RDN-Boost; including the associated background, train/test folders, and the positives/negatives/facts.
+
+Three targets are considered:
+
+  * `infield_fauthor`
+  * `infield_ftitle`
+  * `infield_fvenue`
 
 [Table of Contents](#table-of-contents) - [Wiki](Home)
 
@@ -54,7 +61,58 @@ Linux/Mac:
 
 Windows:
 
+(Coming soon)
 
+[Table of Contents](#table-of-contents) - [Wiki](Home)
+
+---
+
+##### Background.txt
+
+```text
+// Parameters
+usePrologVariables: true.
+setParam: treeDepth=4.
+setParam: nodeSize=2.
+setParam: numOfClauses=8.
+setParam: numOfCycles=8.
+// Modes & Bridgers
+mode: center(+bib, +pos).
+mode: center(+bib, -pos).
+mode: firstin(+bib, +pos).
+mode: firstin(+bib, -pos).
+mode: firstnonauthortitletkn(+bib, +pos).
+mode: firstnonauthortitletkn(+bib, -pos).
+mode: followby(+bib, +pos, #token).
+mode: hascomma(+bib, +pos).
+mode: hascomma(+bib, -pos).
+mode: haspunc(+bib, +pos).
+mode: haspunc(+bib, -pos).
+mode: infield_ftitle(+bibpos).
+mode: infield_fauthor(+bibpos).
+mode: infield_fvenue(+bibpos).
+mode: isalphachar(+token).
+mode: isdate(+token).
+mode: isdigit(+token).
+mode: lastinitial(+bib, +pos).
+mode: lastinitial(+bib, -pos).
+mode: lessthan(+pos, -pos).
+mode: lessthan(-pos, +pos).
+mode: next(+pos, -pos).
+mode: next(-pos, +pos).
+bridger: next/2.
+mode: nextbibpos(+bibpos, -bibpos).
+mode: nextbibpos(-bibpos, +bibpos).
+nextbibpos(BP1,BP2) :- isbibpos(BP1, B,P1), isbibpos(BP2,B,P2), next(P1,P2).
+mode: isbibpos(+bibpos, -bib, -pos).
+mode: isbibpos(+bibpos, +bib, -pos).
+mode: isbibpos(+bibpos, -bib, +pos).
+mode: isbibpos(-bibpos, +bib, +pos).
+bridger: isbibpos/3.
+mode: token(+token, +pos, +bib).
+mode: token(+token, -pos, +bib).
+mode: token(-token, +pos, +bib).
+```
 
 [Table of Contents](#table-of-contents) - [Wiki](Home)
 
