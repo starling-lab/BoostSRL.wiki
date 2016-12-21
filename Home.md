@@ -6,9 +6,15 @@ Current learning approaches for RDNs learn a single probability tree per random 
 
 **Starting out with RDN-Boost**
   1. [Getting Started](wiki/Getting-Started)
+  2. [File Structure](wiki/File-Structure)
+  3. [Basic Usage Parameters](wiki/Basic-Usage-Parameters)
+  4. [Advanced Usage Parameters](wiki/Advanced-Usage-Parameters)
+  5. [Basic Modes Guide](wiki/Basic-Modes-Guide)
+  6. [Advanced Modes Guide](wiki/Advanced-Modes-Guide)
 
 **Extending RDN-Boost**
   1. [Knowledge-based Probabilistic Logic Learning](wiki/Knowledge-based-Probabilistic-Logic-Learning)
+  2. [Regression](wiki/Regression)
 
 **Datasets**
   1. IMDB
