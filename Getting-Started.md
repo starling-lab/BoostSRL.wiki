@@ -15,7 +15,7 @@ Like many things in computer science, usually the best way to learn something is
 5. [Testing a model](#testing-a-model)
 6. [Evaluating Results](#evaluating-results)
 
-Previous Page - [Wiki](Home) - Next Page
+Previous Page - [Wiki](Home) - [Next Page](wiki/File-Structure)
 
 ---
 
