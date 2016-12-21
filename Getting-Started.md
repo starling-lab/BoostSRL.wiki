@@ -1,4 +1,4 @@
-# Part 1 in a Series on BoostSRL
+## Part 1 in a Series on BoostSRL
 
 by: Alexander L. Hayes, Sriraam Natarajan
 
