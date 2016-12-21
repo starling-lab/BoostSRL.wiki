@@ -2,7 +2,6 @@ BoostSRL (Boosting for Statistical Relational Learning) is a gradient-boosting b
 
 Sriraam Natarajan, Tushar Khot, Kristian Kersting and Jude Shavlik, Boosted Statistical Relational Learners: From Benchmarks to Data-Driven Medicine . SpringerBriefs in Computer Science, ISBN: 978-3-319-13643-1, 2015 
 
-
 **Starting out with RDN-Boost**
   1. [Getting Started](wiki/Getting-Started)
   2. [File Structure](wiki/File-Structure)
@@ -19,7 +18,7 @@ Sriraam Natarajan, Tushar Khot, Kristian Kersting and Jude Shavlik, Boosted Stat
   1. IMDB
   2. Cora
   3. uw_cse
-  4. citeseer
+  4. [CiteSeer](wiki/CiteSeer-Dataset)
   5. webkb
   6. toy_cancer
   7. Boston Housing
