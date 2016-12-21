@@ -1,6 +1,6 @@
 ### Dataset 1: CiteSeer
 
-All Datasets: [boost-starai/Datasets](https://github.com/boost-starai/Datasets)
+**All Datasets:** [boost-starai/Datasets](https://github.com/boost-starai/Datasets)
 
 by: Nandini Ramanan, Alexander L. Hayes
 
@@ -55,9 +55,11 @@ Linux/Mac:
 
   `mv (jar file) CiteSeer/`
 
-  Learning: `java -jar BoostSRL.jar -l -train train/ -target infield_fauthor,infield_ftitle,infield_fvenue -trees 10`
+  Learning:
+  `java -jar BoostSRL.jar -l -train train/ -target infield_fauthor,infield_ftitle,infield_fvenue -trees 10`
 
-  Inference: `java -jar BoostSRL.jar -i -test test/ -models train/models/ -target infield_fauthor,infield_ftitle,infield_fvenue -trees 10`
+  Inference:
+  `java -jar BoostSRL.jar -i -test test/ -models train/models/ -target infield_fauthor,infield_ftitle,infield_fvenue -trees 10`
 
 Windows:
 
