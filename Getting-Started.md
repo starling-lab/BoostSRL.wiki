@@ -1,5 +1,4 @@
-### Part 1: Getting Started
-_Part 1 in a Series on RDN-Boost_
+### Part 1 in a Series on RDN-Boost
 
 by: Alexander L. Hayes, Sriraam Natarajan
 
@@ -289,11 +288,20 @@ _Technically_ we're querying a model for an answer here, but we'll call it the t
   The results will look something like this:
 
   ```text
-  fatherOf(jamespotter, harrypotter) 0.8515650320107754
-  fatherOf(lilypotter, harrypotter) 0.6183976863961023
-  fatherOf(narcissamalfoy, dracomalfoy) 0.6183976863961023
-  fatherOf(narcissamalfoy, hermione) 0.0417147941044513
-  fatherOf(dracomalfoy, luciusmalfoy) 0.13352859920895557
+  fatherof(harrypotter, jamespotter) 0.9302510022412153
+  fatherof(harrypotter, lilypotter) 0.3885587740962178
+  fatherof(hermione, mrgranger) 0.9302510022412153
+  fatherof(hermione, mrsgranger) 0.3201700783369277
+  fatherof(dracomalfoy, luciusmalfoy) 0.9302510022412153
+  fatherof(dracomalfoy, narcissamalfoy) 0.3885587740962178
+  fatherof(lunalovegood, xenophiliuslovegood) 0.9302510022412153
+  fatherof(ronweasley, arthurweasley) 0.9287021938229403
+  fatherof(fredweasley, arthurweasley) 0.9287021938229403
+  fatherof(georgeweasley, arthurweasley) 0.9287021938229403
+  fatherof(ginnyweasley, arthurweasley) 0.1668088103055322
+  fatherof(mollyweasley, arthurweasley) 0.17011873568089306
+  fatherof(hermione, narcissamalfoy) 0.007186577579527647
+  fatherof(luciusmalfoy, dracomalfoy) 0.17011873568089306
   ```
 
 5. Results in a nicer format:
