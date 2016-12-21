@@ -1,7 +1,7 @@
 ### Part 1: Getting Started
 _Part 1 in a Series on RDN-Boost_
 
-by: Alexander L. Hayes
+by: Alexander L. Hayes, Sriraam Natarajan
 
 Like many things in computer science, usually the best way to learn something is by doing it. Feel free to download a copy of this repository and follow along with this guide!
 
@@ -27,9 +27,9 @@ _Prerequisites:_
   2. basic shell experience (moving between folders, viewing files)
   3. an Apple/Linux machine (Windows coming soon)
 
-When we explain a phenomenon, we want to state our conclusion and show the steps we took to arrive at it. Neural networks may be capable of producing enticing results, but even if we can explain _how_ they work, using rule extraction to explain _why_ they make a decision is an open research question. The algorithms discussed here are extremely useful because we can explain _why_ they make a decision. For purposes of validation and system confidence, this is a useful ability.
+<!--When we explain a phenomenon, we want to state our conclusion and show the steps we took to arrive at it. Neural networks may be capable of producing enticing results, but even if we can explain _how_ they work, using rule extraction to explain _why_ they make a decision is an open research question. The algorithms discussed here are extremely useful because we can explain _why_ they make a decision. For purposes of validation and system confidence, this is a useful ability.-->
 
-At its core, this is an "Inductive Logic Programming" (ILP) tutorial. We like to think of data as structured. Some features may already exist, but based on these, we want to learn a function to infer more properties.
+At its core, this is a brief "Inductive Logic Programming" (ILP) tutorial. However, we are learning probabilistic (weighted) clauses. Following any standard logic learner, we assume that the data is structured i.e., consists of objects and relationships between the objects. The goal is to induce a theory (regression trees with logical variables in them) from a set of examples (positive and negative as separate files), facts (values of the attributes and/or relationships) and some background knowledge, all in predicate logic format. More on the background knowledge later. Like a typical ILP learner, ours is a discriminative learner and hence requires both positive and negative examples.
 
 [Table of Contents](#table-of-contents) - [Wiki](Home)
 
@@ -39,20 +39,22 @@ At its core, this is an "Inductive Logic Programming" (ILP) tutorial. We like to
 
   * Suppose we have data about some people and some of their relationships. (we'll refer to this information as "facts," more on that later)
 
-  | Name(x) | Sex(x) | ParentOf(y) | SiblingOf(y)
+  | Name(x) | Sex(x) | ChildrenOf(x) | SiblingOf(x)
   :---:|:---:|:---:|:---:
-  Mrs. Bennet | Female | [Elizabeth, Jane] | 0
-  Mr. Bennet | Male | [Elizabeth, Jane] | 0
-  Mr. Lucas | Male | [Charlotte] | 0
-  Lady Lucas | Female | [Charlotte] | 0
-  Elizabeth | Female | 0 | [Jane]
-  Jane | Female | 0 | [Elizabeth]
-  Charlotte | Female | 0 | 0
-  Darcy | Male | 0 | 0
+  Mrs. Bennet | Female | [Elizabeth, Jane] | -
+  Mr. Bennet | Male | [Elizabeth, Jane] | -
+  Mr. Lucas | Male | [Charlotte] | -
+  Lady Lucas | Female | [Charlotte] | -
+  Elizabeth | Female | - | [Jane]
+  Jane | Female | - | [Elizabeth]
+  Charlotte | Female | - | -
+  Darcy | Male | - | -
 
-  * Based on this data, how can an algorithm learn a new rule _FatherOf(y)_?
+Note that the ChildrenOf and SiblingOf are multi-arity relations and hence can have sets of values instead of a single value.
 
-  | Name(x) | Sex(x) | ParentOf(y) | SiblingOf(y) | FatherOf(y)
+  * Assume that the goal is to learn _FatherOf(y)_?
+
+  | Name(x) | Sex(x) | ChildrenOf(x) | SiblingOf(x) | FatherOf(x)
   :---:|:---:|:---:|:---:|:---:
   Mrs. Bennet | Female | [Elizabeth, Jane] | 0 | ?
   Mr. Bennet | Male | [Elizabeth, Jane] | 0 | ?
@@ -64,7 +66,7 @@ At its core, this is an "Inductive Logic Programming" (ILP) tutorial. We like to
   Darcy | Male | 0 | 0 | ?
 
   * We'll start by labeling some positive and negative examples:
-
+<!--
   | Name(x) | Sex(x) | ParentOf(y) | SiblingOf(y) | FatherOf(y) | Positive/Negative
   :---:|:---:|:---:|:---:|:---:|:---:
   Mrs. Bennet | Female | [Elizabeth, Jane] | 0 | 0 | Positive
@@ -75,7 +77,7 @@ At its core, this is an "Inductive Logic Programming" (ILP) tutorial. We like to
   Jane | Female | 0 | [Elizabeth] | 0 | Positive
   Charlotte | Female | 0 | 0 | [Jane] | Negative
   Darcy | Male | 0 | 0 | [Mr. Bennet] | Negative
-
+--!>
 [Table of Contents](#table-of-contents) - [Wiki](Home)
 
 ---
