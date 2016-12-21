@@ -11,7 +11,7 @@ by: Nandini Ramanan, Alexander L. Hayes
 1. [Overview](#overview)
 2. [Download](#download)
 3. [Setup](#setup)
-4. [Background](#background.txt)
+4. [Modes](#modes)
 
 Previous Page - [Wiki](Home) - Next Page
 
@@ -69,7 +69,7 @@ Windows:
 
 ---
 
-##### Background.txt
+##### Modes
 
 ```text
 // Parameters
