@@ -35,7 +35,7 @@ At its core, this is a brief "Inductive Logic Programming" (ILP) tutorial. Howev
 
 ---
 
-##### Setup
+##### Setup as Tables
 
   * Suppose we have data about some people and some of their relationships. (we'll refer to this information as "facts," more on that later)
 
@@ -82,16 +82,18 @@ Note that the ChildrenOf and SiblingOf are multi-arity relations and hence can h
 
 ---
 
-##### From Tables to Lists
+##### From Tables to First-order Predicate Logic Notation
 
-We have the high-level idea of what these relationships look like, all we have to do is get it in a format that is easier to parse. We aren't changing the information, just its representation. This example is fairly small so we can change it by hand, but you'll want to do this with a script when you have larger data.
+Once we have the high-level idea of what these relationships look like, the next step is to convert this into predicate logic format. This is the standard format for most Prolog-based systems but based on feedback from the users of the previous version, we provide a more detailed tutorial on its construction. However, we recommend that a script be used for this automatic construction.
+
+A key difference to standard Prolog systems is that our system makes a restrictive assumption - no function symbols. We only handle predicate (boolean) symbols for ease of learning. However, note that a n-valued function can be represented using n different binary predicates with a mutual exclusive constraint. 
 
 A few things to consider during the transition:
-  1. 'Name' is an identifier. If you are familiar with database systems, it is our primary key value.
+  1. 'Name' is an identifier. If you are familiar with database systems, it is the primary\.
   2. 'Sex' is assumed to be either male or female, so we can simplify by making it a True/False value.
-  3. parentOf, siblingOf, and fatherOf should be changed slightly to show the relationship between two people (e.g. parentOf(mrbennet,jane), shows Mr. Bennet is the parent of Jane)
+  3. parentOf, siblingOf, and fatherOf are binary relations, i.e., they encode the relation between two people (e.g. parentOf(jane,mrbennet), denotes that Mr. Bennet is the parent of Jane)
 
-The target we want to learn is _FatherOf(x,y)_. To learn this rule, the algorithm learns a decision tree that most effectively splits the positive and negative examples. This example is fairly small, but increasing the number of rules also exponentially increases the time it takes to check combinations.
+The target we want to learn is _FatherOf(x,y)_. To learn this rule, the algorithm learns a decision tree that most effectively splits the positive and negative examples. This example is fairly small, and hence a single tree should suffice. However, for more complex problems we need more trees to learn a robust model. In most of our experiments, we use at least 20 trees. 
 
 > _Positive Examples_ [View](https://github.iu.edu/hayesall/RDN-Boost-Tutorial/blob/master/FatherTest/train/train_pos.txt)
   
