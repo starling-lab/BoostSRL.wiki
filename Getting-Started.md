@@ -2,8 +2,6 @@
 
 by: Alexander L. Hayes, Sriraam Natarajan
 
-Like many things in computer science, usually the best way to learn something is by doing it. Feel free to download a copy of this repository and follow along with this guide!
-
 Previous Page - [Wiki](Home) - [Next Page](File-Structure)
 
 ---
@@ -20,6 +18,8 @@ Previous Page - [Wiki](Home) - [Next Page](File-Structure)
 ---
 
 ### Background
+
+Like many things in computer science, usually the best way to learn something is by doing it. Feel free to download a copy of this repository and follow along with this guide!
 
 _Prerequisites:_
   1. some programming experience is recommended
