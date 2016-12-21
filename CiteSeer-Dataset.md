@@ -10,6 +10,7 @@ by: Nandini Ramanan, Alexander L. Hayes
 
 1. [Overview](#overview)
 2. [Download](#download)
+3. [Setup](#setup)
 
 Previous Page - [Wiki](Home) - Next Page
 
@@ -17,7 +18,7 @@ Previous Page - [Wiki](Home) - Next Page
 
 ##### Overview
 
-"CiteSeer" is a relational dataset of publication citations created for [Alchemy](https://alchemy.cs.washington.edu/), the original dataset is available on [their website](https://alchemy.cs.washington.edu/data/citeseer/). This version has modifications to work with RDN-Boost, including the associated background, train/test folders, and the positives/negatives/facts.
+"CiteSeer" is a relational dataset of publication citations for [Alchemy](https://alchemy.cs.washington.edu/), the original dataset is available on [their website](https://alchemy.cs.washington.edu/data/citeseer/). This version has modifications to work with RDN-Boost; including the associated background, train/test folders, and the positives/negatives/facts.
 
 [Table of Contents](#table-of-contents) - [Wiki](Home)
 
@@ -28,12 +29,23 @@ Previous Page - [Wiki](Home) - Next Page
 Download: [CiteSeer.zip](https://github.com/boost-starai/Datasets/blob/master/CiteSeer/CiteSeer.zip?raw=true) (2.28 MB)
 
 md5sum: 49ef2996558159ef3432bdb4c215f243
+sha256sum: a1bb92419f7641761e7c4eec1384c90b3386a7d2ea388d7fb2d72a335bb9a218
 
 [Table of Contents](#table-of-contents) - [Wiki](Home)
 
 ---
 
-##### 
+##### Setup
+
+1. Unzip CiteSeer.zip
+  
+  `unzip CiteSeer.zip`
+
+2. If you're using a jar file:
+
+  `mv (jar file) CiteSeer/`
+
+  `java -jar BoostSRL.jar -l -train train/ -target infield_fauthor,infield_ftitle,infield_fvenue -trees 10`
 
 [Table of Contents](#table-of-contents) - [Wiki](Home)
 
