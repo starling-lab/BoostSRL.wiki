@@ -1,4 +1,4 @@
-### Dataset 1: CiteSeer
+# Dataset 1: CiteSeer
 
 **All Datasets:** [boost-starai/Datasets](https://github.com/boost-starai/Datasets)
 
@@ -6,7 +6,7 @@ by: Nandini Ramanan, Alexander L. Hayes
 
 ---
 
-##### Table of Contents:
+### Table of Contents:
 
 1. [Overview](#overview)
 2. [Download](#download)
@@ -17,7 +17,7 @@ Previous Page - [Wiki](Home) - Next Page
 
 ---
 
-##### Overview
+### Overview
 
 "CiteSeer" is a relational dataset of publication citations for [Alchemy](https://alchemy.cs.washington.edu/), the original dataset is available on [their website](https://alchemy.cs.washington.edu/data/citeseer/). This version has modifications to work with RDN-Boost; including the associated background, train/test folders, and the positives/negatives/facts.
 
@@ -31,7 +31,7 @@ Three targets are considered:
 
 ---
 
-##### Download
+### Download
 
 Download: [CiteSeer.zip](https://github.com/boost-starai/Datasets/blob/master/CiteSeer/CiteSeer.zip?raw=true) (2.28 MB)
 
@@ -43,7 +43,7 @@ sha256sum: a1bb92419f7641761e7c4eec1384c90b3386a7d2ea388d7fb2d72a335bb9a218
 
 ---
 
-##### Setup
+### Setup
 
 Linux/Mac:
 
@@ -69,7 +69,7 @@ Windows:
 
 ---
 
-##### Modes
+### Modes
 
 ```text
 // Parameters
