@@ -99,51 +99,46 @@ The target we want to learn is _fatherof(x,y)_. To learn this rule, the algorith
 > _Positive Examples_ [View](https://github.iu.edu/hayesall/RDN-Boost-Tutorial/blob/master/FatherTest/train/train_pos.txt)
   
   ```text
-  fatherOf(mrbennet,elizabeth).
-  fatherOf(mrbennet,jane).
-  fatherOf(mrlucas,charlotte).
+  fatherof(elizabeth,mrbennet).
+  fatherof(jane,mrbennet).
+  fatherof(charlotte,mrlucas).
   ```
 
 > _Negative Examples_ [View](https://github.iu.edu/hayesall/RDN-Boost-Tutorial/blob/master/FatherTest/train/train_neg.txt)
   
   ```text
-  fatherOf(mrsbennet,elizabeth).
-  fatherOf(mrlucas,elizabeth).
-  fatherOf(mrslucas,charlotte).
-  fatherOf(mrslucas,darcy).
-  fatherOf(mrslucas,jane).
-  fatherOf(elizabeth,charlotte).
-  fatherOf(elizabeth,darcy).
-  fatherOf(jane,mrbennet).
-  fatherOf(jane,mrsbennet).
-  fatherOf(jane,mrlucas).
-  fatherOf(jane,mrslucas).
-  fatherOf(charlotte,charlotte).
-  fatherOf(charlotte,mrbennet).
-  fatherOf(darcy,mrbennet).
-  fatherOf(darcy,mrsbennet).
-  fatherOf(darcy,mrslucas).
+  fatherof(elizabeth,mrsbennet).
+  fatherof(elizabeth,mrlucas).
+  fatherof(charlotte,mrslucas).
+  fatherof(darcy,mrslucas).
+  fatherof(jane,mrslucas).
+  fatherof(charlotte,elizabeth).
+  fatherof(darcy,elizabeth).
+  fatherof(mrbennet,jane).
+  fatherof(mrsbennet,jane).
+  fatherof(mrlucas,jane).
+  fatherof(mrslucas,jane).
+  fatherof(charlotte,charlotte).
+  fatherof(mrbennet,charlotte).
+  fatherof(mrbennet,darcy).
+  fatherof(mrsbennet,darcy).
+  fatherof(mrslucas,darcy).
   ```
 
 > _Facts_ [View](https://github.iu.edu/hayesall/RDN-Boost-Tutorial/blob/master/FatherTest/train/train_facts.txt)
   
   ```text
-  male(mrsbennet,0).
-  male(mrbennet,1).
-  male(mrlucas,1).
-  male(mrslucas,0).
-  male(elizabeth,0).
-  male(jane,0).
-  male(charlotte,0).
-  male(darcy,1).
-  parentOf(mrsbennet,elizabeth).
-  parentOf(mrsbennet,jane).
-  parentOf(mrbennet,elizabeth).
-  parentOf(mrbennet,jane).
-  parentOf(mrlucas,charlotte).
-  parentOf(mrslucas,charlotte).
-  siblingOf(elizabeth,jane).
-  siblingOf(jane,elizabeth).
+  male(mrbennet).
+  male(mrlucas).
+  male(darcy).
+  childof(mrbennet,elizabeth).
+  childof(mrsbennet,elizabeth).
+  childof(mrbennet,jane).
+  childof(mrsbennet,jane).
+  childof(mrlucas,charlotte).
+  childof(mrslucas,charlotte).
+  siblingof(jane,elizabeth).
+  siblingof(elizabeth,jane).
   ```
 
 [Table of Contents](#table-of-contents) - [Wiki](Home)
@@ -218,22 +213,46 @@ _Technically_ we're querying a model for an answer here, but we'll call it the t
 
   > _Facts_ [View](https://github.iu.edu/hayesall/RDN-Boost-Tutorial/blob/master/FatherTest/test/test_facts.txt)
 
-    ```text
-    male(mrgranger,1).
-    male(mrsgranger,0).
-    male(hermione,0).
-    male(jamespotter,1).
-    male(lilypotter,0).
-    male(harrypotter,1).
-    male(luciusmalfoy,1).
-    male(narcissamalfoy,0).
-    male(dracomalfoy,1).
-    parentOf(mrgranger,hermione).
-    parentOf(mrsgranger,hermione).
-    parentOf(jamespotter,harrypotter).
-    parentOf(lilypotter,harrypotter).
-    parentOf(luciusmalfoy,dracomalfoy).
-    parentOf(narcissamalfoy,dracomalfoy).
+  ```text
+  male(mrgranger).
+  male(jamespotter).
+  male(harrypotter).
+  male(luciusmalfoy).
+  male(dracomalfoy).
+  male(arthurweasley).
+  male(ronweasley).
+  male(fredweasley).
+  male(georgeweasley).
+  male(hagrid).
+  male(dumbledore).
+  male(xenophiliuslovegood).
+  male(cygnusblack).
+  siblingof(fredweasley,ronweasley).
+  siblingof(georgeweasley,ronweasley).
+  siblingof(ginnyweasley,ronweasley).
+  siblingof(ronweasley,fredweasley).
+  siblingof(georgeweasley,fredweasley).
+  siblingof(ginnyweasley,fredweasley).
+  siblingof(ronweasley,georgeweasley).
+  siblingof(fredweasley,georgeweasley).
+  siblingof(ginnyweasley,georgeweasley).
+  siblingof(ronweasley,ginnyweasley).
+  siblingof(fredweasley,ginnyweasley).
+  siblingof(georgeweasley,ginnyweasley).
+  childof(mrgranger,hermione).
+  childof(mrsgranger,hermione).
+  childof(jamespotter,harrypotter).
+  childof(lilypotter,harrypotter).
+  childof(luciusmalfoy,dracomalfoy).
+  childof(narcissamalfoy,dracomalfoy).
+  childof(arthurweasley,ronweasley).
+  childof(mollyweasley,ronweasley).
+  childof(arthurweasley,fredweasley).
+  childof(mollyweasley,fredweasley).
+  childof(arthurweasley,georgeweasley).
+  childof(mollyweasley,georgeweasley).
+  childof(xenophiliuslovegood,lunalovegood).
+  childof(cygnusblack,narcissamalfoy).
     ```
 
   > _Positive Examples_ [View](https://github.iu.edu/hayesall/RDN-Boost-Tutorial/blob/master/FatherTest/test/test_pos.txt)
@@ -241,11 +260,21 @@ _Technically_ we're querying a model for an answer here, but we'll call it the t
   In this case, we'll only add the examples we want to test.
 
   ```text
-  fatherOf(jamespotter,harrypotter)
-  fatherOf(lilypotter,harrypotter)
-  fatherOf(narcissamalfoy,dracomalfoy)
-  fatherOf(narcissamalfoy,hermione)
-  fatherOf(dracomalfoy,luciusmalfoy)
+  fatherof(harrypotter,jamespotter).
+  fatherof(harrypotter,lilypotter).
+  fatherof(hermione,mrgranger).
+  fatherof(hermione,mrsgranger).
+  fatherof(dracomalfoy,luciusmalfoy).
+  fatherof(dracomalfoy,narcissamalfoy).
+  fatherof(lunalovegood,xenophiliuslovegood).
+  fatherof(ronweasley,arthurweasley).
+  fatherof(fredweasley,arthurweasley).
+  fatherof(georgeweasley,arthurweasley).
+  fatherof(ginnyweasley,arthurweasley).
+  fatherof(mollyweasley,arthurweasley).
+  fatherof(hermione,narcissamalfoy).
+  fatherof(luciusmalfoy,dracomalfoy).
+
   ```
 
 3. Run the testing command from the `FatherTest` directory:
