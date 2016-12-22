@@ -176,7 +176,7 @@ _"fathers are parents"_
 
 ![first learned tree, showing that fathers are probably parents](https://github.com/boost-starai/BoostSRL-TutorialFiles/blob/master/images/WILLTreeFor_fatherOf0.png "first learned tree, showing that fathers are probably parents")
 
-Next, if the person is male (1=true), they are also more likely to be a father:
+Next, if the person is male, they are also more likely to be a father:
 
 _"fathers are male"_
 
