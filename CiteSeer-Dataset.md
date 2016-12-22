@@ -4,6 +4,8 @@
 
 by: Nandini Ramanan, Alexander L. Hayes
 
+Previous Page - [Wiki](Home) - Next Page
+
 ---
 
 ### Table of Contents:
@@ -12,8 +14,6 @@ by: Nandini Ramanan, Alexander L. Hayes
 2. [Download](#download)
 3. [Setup](#setup)
 4. [Modes](#modes)
-
-Previous Page - [Wiki](Home) - Next Page
 
 ---
 
