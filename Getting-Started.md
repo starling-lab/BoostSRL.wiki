@@ -48,7 +48,7 @@ At its core, this is a brief "Inductive Logic Programming" (ILP) tutorial. Howev
 
 Note that the Child and Sibling are multi-arity relations and hence can have sets of values instead of a single value.
 
-  * Assume that the goal is to learn _Father(X)_? given the information in the tables, i.e. given that you know the names of the domain objects (people in this case), their sex, their children and their siblings.
+  * Assume that the goal is to learn _father(X)_? given the information in the tables, i.e. given that you know the names of the domain objects (people in this case), their sex, their children and their siblings.
 
 <!--
   * We'll start by labeling some positive and negative examples:
