@@ -35,7 +35,7 @@ At its core, this is a brief "Inductive Logic Programming" (ILP) tutorial. Howev
 
   * Suppose we have data about some people and some of their relationships. (we'll refer to this information as "facts," more on that later)
 
-  | Name(x) | Sex(x) | ChildrenOf(x) | SiblingOf(x)
+  | Name | Sex | Child | Sibling
   :---:|:---:|:---:|:---:
   James Potter | Male | [Harry Potter] | -
   Lily Potter | Female | [Harry Potter] | -
@@ -46,7 +46,7 @@ At its core, this is a brief "Inductive Logic Programming" (ILP) tutorial. Howev
   Fred | Male | - | [Ron, Ginny]
   Ginny | Female | - | [Ron, Fred]
 
-Note that the ChildrenOf and SiblingOf are multi-arity relations and hence can have sets of values instead of a single value.
+Note that the Child and Sibling are multi-arity relations and hence can have sets of values instead of a single value.
 
   * Assume that the goal is to learn _FatherOf(y)_?
 
