@@ -186,7 +186,7 @@ Each tree builds on the error of the previous tree. By combining the trees the m
 
 ![trees one through ten, combined](https://github.com/boost-starai/BoostSRL-TutorialFiles/blob/master/images/CombinedTreesfatherOf.png "trees one through ten, combined")
 
-This tree shows that fatherOf(D,E) is most likely to be true when _D_ is the parent of _E_, and _D_ is also male.
+This tree shows that father(D,E) is most likely to be true when _D_ is the parent of _E_, and _D_ is also male.
 
 [Table of Contents](#table-of-contents) - [Wiki](Home)
 
