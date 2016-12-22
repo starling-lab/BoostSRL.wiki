@@ -48,7 +48,7 @@ At its core, this is a brief "Inductive Logic Programming" (ILP) tutorial. Howev
 
 Note that the Child and Sibling are multi-arity relations and hence can have sets of values instead of a single value.
 
-  * Assume that the goal is to learn _father(X)_? given the information in the tables, i.e. given that you know the names of the domain objects (people in this case), their sex, their children and their siblings.
+  * Assume that the goal is to learn _father(X)_?. This means that the goal is to learn logic rules for the father of any given domain object X (persons in this case), given the information in the tables, i.e. given that you know the names of the domain objects, their sex, their children and their siblings.
 
 <!--
   * We'll start by labeling some positive and negative examples:
@@ -79,7 +79,7 @@ A few things to consider during the transition:
   2. 'Sex' is assumed to be either male or female, so we can simplify by making it a True/False value.
   3. childof, siblingof, and fatherof are binary relations, i.e., they encode the relation between two people (e.g. childof(mrbennet,jane), denotes that Jane is the parent of Mr. Bennet)
 
-The target we want to learn is _fatherof(x,y)_. To learn this rule, the algorithm learns a decision tree that most effectively splits the positive and negative examples. This example is fairly small, and hence a few trees should suffice. However, for more complex problems we need more trees to learn a robust model. In most of our experiments, we use at least 20 trees. 
+The target we want to learn is _father(x,y)_. To learn this rule, the algorithm learns a decision tree that most effectively splits the positive and negative examples. This example is fairly small, and hence a few trees should suffice. However, for more complex problems we need more trees to learn a robust model. In most of our experiments, we use at least 20 trees. 
 
 > _Positive Examples_ [View](https://github.iu.edu/hayesall/RDN-Boost-Tutorial/blob/master/FatherTest/train/train_pos.txt)
   
@@ -196,9 +196,9 @@ This tree shows that fatherOf(D,E) is most likely to be true when _D_ is the par
 
 _Technically_ we're querying a model for an answer here, but we'll call it the testing phase.
 
-1. We have a new set of data, and we want to know about the _FatherOf(y)_ relationship:
+1. We have a new set of data, and we want to know about the _father(x)_ relationship:
 
-  | Name(x) | Sex(x) | ChildOf(y) | SiblingOf(y) | FatherOf(y)
+  | Name | Sex | Child | Sibling | Father
   :---:|:---:|:---:|:---:|:---:
   Mr. Bennet | Male | [Elizabeth, Jane] | - | ?
   Mrs. Bennet | Female | [Elizabeth, Jane] | - | ?
@@ -247,7 +247,7 @@ _Technically_ we're querying a model for an answer here, but we'll call it the t
 4. Enter the `test` directory and look at the results:
 
   * `cd test`
-  * `less results_fatherOf.db`
+  * `less results_father.db`
 
   The results will look something like this:
 
@@ -263,7 +263,7 @@ _Technically_ we're querying a model for an answer here, but we'll call it the t
 
 5. Results in a nicer format:
 
-  | Person A | Person B | Probability fatherOf(A,B)
+  | Person A | Person B | Probability of A being the father of B
   :---:|:---:|:---:
   Elizabeth | Mr. Bennet | 84.691%
   Jane | Mr. Bennet | 84.691%
