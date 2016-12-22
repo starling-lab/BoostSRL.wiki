@@ -50,17 +50,6 @@ Note that the Child and Sibling are multi-arity relations and hence can have set
 
   * Assume that the goal is to learn _FatherOf(y)_?
 
-  | Name(x) | Sex(x) | ChildrenOf(x) | SiblingOf(x) | Father(x)
-  :---:|:---:|:---:|:---:|:---:
-  James Potter | Male | [Harry Potter] | - | ?
-  Lily Potter | Female | [Harry Potter] | - | ?
-  Harry Potter | Male | - | - | ?
-  Arthur Weasley | Male | [Ron, Fred, Ginny] | - | ?
-  Molly Weasley | Female | [Ron, Fred, Ginny] | - | ?
-  Ron | Male | - | [Fred, Ginny] | ?
-  Fred | Male | - | [Ron, Ginny] | ?
-  Ginny | Female | - | [Ron, Fred] | ?
-
 <!--
   * We'll start by labeling some positive and negative examples:
 
