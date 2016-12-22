@@ -51,7 +51,7 @@ Note that the ChildrenOf and SiblingOf are multi-arity relations and hence can h
 
   * Assume that the goal is to learn _FatherOf(y)_?
 
-  | Name(x) | Sex(x) | ChildrenOf(x) | SiblingOf(x) | FatherOf(x)
+  | Name(x) | Sex(x) | ChildrenOf(x) | SiblingOf(x) | Father(x)
   :---:|:---:|:---:|:---:|:---:
   James Potter | Male | [Harry Potter] | - | ?
   Lily Potter | Female | [Harry Potter] | - | ?
@@ -65,7 +65,7 @@ Note that the ChildrenOf and SiblingOf are multi-arity relations and hence can h
 <!--
   * We'll start by labeling some positive and negative examples:
 
-  | Name(x) | Sex(x) | ParentOf(y) | SiblingOf(y) | FatherOf(y) | Positive/Negative
+  | Name(x) | Sex(x) | ParentOf(y) | SiblingOf(y) | Father(y) | Positive/Negative
   :---:|:---:|:---:|:---:|:---:|:---:
   Mrs. Bennet | Female | [Elizabeth, Jane] | - | - | Positive
   Mr. Bennet | Male | [Elizabeth, Jane] | - | [Elizabeth, Jane] | Positive
@@ -164,7 +164,7 @@ There's one more piece we need: the _background_.
 
 > _background_ [View](FatherTest/father_bk.txt)
 
-  ```bash
+  ```text
   // Parameters
   setParam: maxTreeDepth=3.
   setParam: nodeSize=1.
@@ -180,7 +180,7 @@ Enter the directory and run the jar file to train the model.
 
 `cd FatherTest`
 
-`java -jar RDNBoost-wTreeAdderApproxCount.jar -l -combine -train train/ -target fatherOf -trees 10 >outlog.txt 2>&1 &`
+`java -jar RDNBoost-wTreeAdderApproxCount.jar -l -combine -train train/ -target fatherOf -trees 10`
 
 First it finds parentOf(A,B):
 
