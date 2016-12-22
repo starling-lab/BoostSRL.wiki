@@ -263,7 +263,7 @@ _Technically_ we're querying a model for an answer here, but we'll call it the t
 
 5. Results in a nicer format:
 
-  | Person A | Person B | Probability of A being the father of B
+  | Person A | Person B | Probability of B being the father of A
   :---:|:---:|:---:
   Elizabeth | Mr. Bennet | 84.691%
   Jane | Mr. Bennet | 84.691%
