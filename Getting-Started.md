@@ -26,8 +26,6 @@ _Prerequisites:_
   2. basic shell experience (moving between folders, viewing files)
   3. an Apple/Linux machine (Windows coming soon)
 
-<!--When we explain a phenomenon, we want to state our conclusion and show the steps we took to arrive at it. Neural networks may be capable of producing enticing results, but even if we can explain _how_ they work, using rule extraction to explain _why_ they make a decision is an open research question. The algorithms discussed here are extremely useful because we can explain _why_ they make a decision. For purposes of validation and system confidence, this is a useful ability.-->
-
 At its core, this is a brief "Inductive Logic Programming" (ILP) tutorial. However, we are learning probabilistic (weighted) clauses. Following any standard logic learner, we assume that the data is structured i.e., consists of objects and relationships between the objects. The goal is to induce a theory (regression trees with logical variables in them) from a set of examples (positive and negative as separate files), facts (values of the attributes and/or relationships) and some background knowledge, all in predicate logic format. More on the background knowledge later. Like a typical ILP learner, ours is a discriminative learner and hence requires both positive and negative examples.
 
 [Table of Contents](#table-of-contents) - [Wiki](Home)
@@ -40,14 +38,14 @@ At its core, this is a brief "Inductive Logic Programming" (ILP) tutorial. Howev
 
   | Name(x) | Sex(x) | ChildrenOf(x) | SiblingOf(x)
   :---:|:---:|:---:|:---:
-  Mrs. Bennet | Female | [Elizabeth, Jane] | -
-  Mr. Bennet | Male | [Elizabeth, Jane] | -
-  Mr. Lucas | Male | [Charlotte] | -
-  Lady Lucas | Female | [Charlotte] | -
-  Elizabeth | Female | - | [Jane]
-  Jane | Female | - | [Elizabeth]
-  Charlotte | Female | - | -
-  Darcy | Male | - | -
+  James Potter | Male | [Harry Potter] | -
+  Lily Potter | Female | [Harry Potter] | -
+  Harry Potter | Male | - | -
+  Arthur Weasley | Male | [Ron, Fred, Ginny] | -
+  Molly Weasley | Female | [Ron, Fred, Ginny] | -
+  Ron | Male | - | [Fred, Ginny]
+  Fred | Male | - | [Ron, Ginny]
+  Ginny | Female | - | [Ron, Fred]
 
 Note that the ChildrenOf and SiblingOf are multi-arity relations and hence can have sets of values instead of a single value.
 
@@ -55,14 +53,14 @@ Note that the ChildrenOf and SiblingOf are multi-arity relations and hence can h
 
   | Name(x) | Sex(x) | ChildrenOf(x) | SiblingOf(x) | FatherOf(x)
   :---:|:---:|:---:|:---:|:---:
-  Mrs. Bennet | Female | [Elizabeth, Jane] | - | ?
-  Mr. Bennet | Male | [Elizabeth, Jane] | - | ?
-  Mr. Lucas | Male | [Charlotte] | - | ?
-  Lady Lucas | Female | [Charlotte] | - | ?
-  Elizabeth | Female | - | [Jane] | ?
-  Jane | Female | - | [Elizabeth] | ?
-  Charlotte | Female | - | - | ?
-  Darcy | Male | - | - | ?
+  James Potter | Male | [Harry Potter] | - | ?
+  Lily Potter | Female | [Harry Potter] | - | ?
+  Harry Potter | Male | - | - | ?
+  Arthur Weasley | Male | [Ron, Fred, Ginny] | - | ?
+  Molly Weasley | Female | [Ron, Fred, Ginny] | - | ?
+  Ron | Male | - | [Fred, Ginny] | ?
+  Fred | Male | - | [Ron, Ginny] | ?
+  Ginny | Female | - | [Ron, Fred] | ?
 
 <!--
   * We'll start by labeling some positive and negative examples:
