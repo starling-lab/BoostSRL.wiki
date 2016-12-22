@@ -9,7 +9,7 @@ Previous Page - [Wiki](Home) - [Next Page](File-Structure)
 ### Table of Contents:
 
 1. [Background](#background)
-2. [Setup](#setup-as-tables)
+2. [Setup as Tables](#setup-as-tables)
 3. [From Tables to Lists](#from-tables-to-lists)
 4. [Training a Model](#training-a-model)
 5. [Testing a model](#testing-a-model)
