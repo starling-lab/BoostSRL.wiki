@@ -13,8 +13,9 @@ Previous Page - [Wiki](Home) - [Next Page](File-Structure)
 3. [From Tables to Lists](#from-tables-to-lists)
 4. [Training a Model](#training-a-model)
 5. [Testing a model](#testing-a-model)
+<!--
 6. [Evaluating Results](#evaluating-results)
-
+-->
 ---
 
 ### Background
@@ -91,7 +92,7 @@ A few things to consider during the transition:
   2. 'Sex' is assumed to be either male or female, so we can simplify by making it a True/False value.
   3. childof, siblingof, and fatherof are binary relations, i.e., they encode the relation between two people (e.g. childof(mrbennet,jane), denotes that Jane is the parent of Mr. Bennet)
 
-The target we want to learn is _fatherof(x,y)_. To learn this rule, the algorithm learns a decision tree that most effectively splits the positive and negative examples. This example is fairly small, and hence a single tree should suffice. However, for more complex problems we need more trees to learn a robust model. In most of our experiments, we use at least 20 trees. 
+The target we want to learn is _fatherof(x,y)_. To learn this rule, the algorithm learns a decision tree that most effectively splits the positive and negative examples. This example is fairly small, and hence a few trees should suffice. However, for more complex problems we need more trees to learn a robust model. In most of our experiments, we use at least 20 trees. 
 
 > _Positive Examples_ [View](https://github.iu.edu/hayesall/RDN-Boost-Tutorial/blob/master/FatherTest/train/train_pos.txt)
   
@@ -180,7 +181,7 @@ Enter the directory and run the jar file to train the model.
 
 `cd FatherTest`
 
-`java -jar RDNBoost-wTreeAdderApproxCount.jar -l -combine -train train/ -target fatherOf -trees 10`
+`java -jar BoostSRL.jar -l -combine -train train/ -target father -trees 10`
 
 First it finds parentOf(A,B):
 
@@ -212,87 +213,49 @@ _Technically_ we're querying a model for an answer here, but we'll call it the t
 
   | Name(x) | Sex(x) | ChildOf(y) | SiblingOf(y) | FatherOf(y)
   :---:|:---:|:---:|:---:|:---:
-  James Potter | Male | [Harry] | - | ?
-  Lily Potter | Female | [Harry] | - | ?
-  Harry | Male | - | - | ?
-  Mr. Granger | Male | [Hermione] | - | ?
-  Mrs. Granger | Female | [Hermione] | - | ?
-  Hermione | Female | - | - | ?
-  Lucius Malfoy | Male | [Draco] | - | ?
-  Narcissa Malfoy | Female | [Draco] | - | ?
-  Draco | Male | - | - | ?
+  Mr. Bennet | Male | [Elizabeth, Jane] | - | ?
+  Mrs. Bennet | Female | [Elizabeth, Jane] | - | ?
+  Elizabeth | Female | - | [Jane] | ?
+  Jane | Female | [Elizabeth] | - | ?
+  Mr. Lucas | Male | [Charlotte] | - | ?
+  Mrs. Lucas | Female | [Charlotte] | - | ?
+  Charlotte | Female | - | - | ?
 
 2. Outline the facts and "positive examples" to test:
 
   > _Facts_ [View](https://github.iu.edu/hayesall/RDN-Boost-Tutorial/blob/master/FatherTest/test/test_facts.txt)
 
   ```text
-  male(mrgranger).
-  male(jamespotter).
-  male(harrypotter).
-  male(luciusmalfoy).
-  male(dracomalfoy).
-  male(arthurweasley).
-  male(ronweasley).
-  male(fredweasley).
-  male(georgeweasley).
-  male(hagrid).
-  male(dumbledore).
-  male(xenophiliuslovegood).
-  male(cygnusblack).
-  siblingof(fredweasley,ronweasley).
-  siblingof(georgeweasley,ronweasley).
-  siblingof(ginnyweasley,ronweasley).
-  siblingof(ronweasley,fredweasley).
-  siblingof(georgeweasley,fredweasley).
-  siblingof(ginnyweasley,fredweasley).
-  siblingof(ronweasley,georgeweasley).
-  siblingof(fredweasley,georgeweasley).
-  siblingof(ginnyweasley,georgeweasley).
-  siblingof(ronweasley,ginnyweasley).
-  siblingof(fredweasley,ginnyweasley).
-  siblingof(georgeweasley,ginnyweasley).
-  childof(mrgranger,hermione).
-  childof(mrsgranger,hermione).
-  childof(jamespotter,harrypotter).
-  childof(lilypotter,harrypotter).
-  childof(luciusmalfoy,dracomalfoy).
-  childof(narcissamalfoy,dracomalfoy).
-  childof(arthurweasley,ronweasley).
-  childof(mollyweasley,ronweasley).
-  childof(arthurweasley,fredweasley).
-  childof(mollyweasley,fredweasley).
-  childof(arthurweasley,georgeweasley).
-  childof(mollyweasley,georgeweasley).
-  childof(xenophiliuslovegood,lunalovegood).
-  childof(cygnusblack,narcissamalfoy).
-    ```
+  male(mrbennet).
+  male(mrlucas).
+  male(darcy).
+  childof(mrbennet,elizabeth).
+  childof(mrsbennet,elizabeth).
+  childof(mrbennet,jane).
+  childof(mrsbennet,jane).
+  childof(mrlucas,charlotte).
+  childof(mrslucas,charlotte).
+  siblingof(jane,elizabeth).
+  siblingof(elizabeth,jane).
+  ```
 
   > _Positive Examples_ [View](https://github.iu.edu/hayesall/RDN-Boost-Tutorial/blob/master/FatherTest/test/test_pos.txt)
 
   In this case, we'll only add the examples we want to test.
 
   ```text
-  fatherof(harrypotter,jamespotter).
-  fatherof(harrypotter,lilypotter).
-  fatherof(hermione,mrgranger).
-  fatherof(hermione,mrsgranger).
-  fatherof(dracomalfoy,luciusmalfoy).
-  fatherof(dracomalfoy,narcissamalfoy).
-  fatherof(lunalovegood,xenophiliuslovegood).
-  fatherof(ronweasley,arthurweasley).
-  fatherof(fredweasley,arthurweasley).
-  fatherof(georgeweasley,arthurweasley).
-  fatherof(ginnyweasley,arthurweasley).
-  fatherof(mollyweasley,arthurweasley).
-  fatherof(hermione,narcissamalfoy).
-  fatherof(luciusmalfoy,dracomalfoy).
-
+  father(elizabeth,mrbennet).
+  father(jane,mrbennet).
+  father(charlotte,mrlucas).
+  father(charlotte,mrsbennet).
+  father(jane,mrlucas).
+  father(mrsbennet,mrbennet).
+  father(jane,elizabeth).
   ```
 
 3. Run the testing command from the `FatherTest` directory:
   
-  `java -jar RDNBoost-wTreeAdderApproxCount.jar -i -model train/models -test test/ -target fatherOf -trees 10 >outlog.txt 2>&1 &`
+  `java -jar BoostSRL.jar -i -model train/models -test test/ -target father -trees 10`
   
 4. Enter the `test` directory and look at the results:
 
@@ -302,35 +265,32 @@ _Technically_ we're querying a model for an answer here, but we'll call it the t
   The results will look something like this:
 
   ```text
-  fatherof(harrypotter, jamespotter) 0.9302510022412153
-  fatherof(harrypotter, lilypotter) 0.3885587740962178
-  fatherof(hermione, mrgranger) 0.9302510022412153
-  fatherof(hermione, mrsgranger) 0.3201700783369277
-  fatherof(dracomalfoy, luciusmalfoy) 0.9302510022412153
-  fatherof(dracomalfoy, narcissamalfoy) 0.3885587740962178
-  fatherof(lunalovegood, xenophiliuslovegood) 0.9302510022412153
-  fatherof(ronweasley, arthurweasley) 0.9287021938229403
-  fatherof(fredweasley, arthurweasley) 0.9287021938229403
-  fatherof(georgeweasley, arthurweasley) 0.9287021938229403
-  fatherof(ginnyweasley, arthurweasley) 0.1668088103055322
-  fatherof(mollyweasley, arthurweasley) 0.17011873568089306
-  fatherof(hermione, narcissamalfoy) 0.007186577579527647
-  fatherof(luciusmalfoy, dracomalfoy) 0.17011873568089306
+  father(elizabeth, mrbennet) 0.8469089683281722
+  father(jane, mrbennet) 0.8469089683281722
+  father(charlotte, mrlucas) 0.8469089683281722
+  father(charlotte, mrsbennet) 0.03200025741806517
+  father(jane, mrlucas) 0.06111079239086714
+  father(mrsbennet, mrbennet) 0.06111079239086714
+  father(jane, elizabeth) 0.03200025741806517
   ```
 
 5. Results in a nicer format:
 
   | Person A | Person B | Probability fatherOf(A,B)
   :---:|:---:|:---:
-  James Potter | Harry Potter | 85.156%
-  Lily Potter | Harry Potter | 61.839%
-  Narcissa Malfoy | Draco Malfoy | 61.839%
-  Narcissa Malfoy | Hermione | 4.171%
-  Draco Malfoy | Lucius Malfoy | 13.352%
+  Elizabeth | Mr. Bennet | 84.691%
+  Jane | Mr. Bennet | 84.691%
+  Charlotte | Mr. Lucas | 84.691%
+  Charlotte | Mrs. Bennet | 3.200%
+  Jane | Mr. Lucas | 6.111%
+  Mrs. Bennet | Mr. Bennet | 6.111%
+  Jane | Elizabeth | 3.200%
 
 [Table of Contents](#table-of-contents) - [Wiki](Home)
 
 ---
+
+<!--
 
 ### Evaluating Results
 
@@ -348,3 +308,5 @@ Yes! It allows us to reason over uncertain domains using the power of probabilit
 [Table of Contents](#table-of-contents) - [Wiki](Home)
 
 ---
+
+-->
