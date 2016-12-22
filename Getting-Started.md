@@ -96,46 +96,62 @@ The target we want to learn is _fatherof(x,y)_. To learn this rule, the algorith
 > _Positive Examples_ [View](https://github.iu.edu/hayesall/RDN-Boost-Tutorial/blob/master/FatherTest/train/train_pos.txt)
   
   ```text
-  fatherof(elizabeth,mrbennet).
-  fatherof(jane,mrbennet).
-  fatherof(charlotte,mrlucas).
+  father(harrypotter,jamespotter).
+  father(ginnyweasley,arthurweasley).
+  father(ronweasley,arthurweasley).
+  father(fredweasley,arthurweasley).
+  ...
   ```
 
 > _Negative Examples_ [View](https://github.iu.edu/hayesall/RDN-Boost-Tutorial/blob/master/FatherTest/train/train_neg.txt)
   
   ```text
-  fatherof(elizabeth,mrsbennet).
-  fatherof(elizabeth,mrlucas).
-  fatherof(charlotte,mrslucas).
-  fatherof(darcy,mrslucas).
-  fatherof(jane,mrslucas).
-  fatherof(charlotte,elizabeth).
-  fatherof(darcy,elizabeth).
-  fatherof(mrbennet,jane).
-  fatherof(mrsbennet,jane).
-  fatherof(mrlucas,jane).
-  fatherof(mrslucas,jane).
-  fatherof(charlotte,charlotte).
-  fatherof(mrbennet,charlotte).
-  fatherof(mrbennet,darcy).
-  fatherof(mrsbennet,darcy).
-  fatherof(mrslucas,darcy).
+  father(harrypotter,mollyweasley).
+  father(georgeweasley,jamespotter).
+  father(harrypotter,arthurweasley).
+  father(harrypotter,lilypotter).
+  father(ginnyweasley,harrypotter).
+  father(mollyweasley,arthurweasley).
+  father(fredweasley,georgeweasley).
+  father(georgeweasley,fredweasley).
+  father(harrypotter,ronweasley).
+  father(georgeweasley,harrypotter).
+  father(mollyweasley,lilypotter).
+  ...
   ```
 
 > _Facts_ [View](https://github.iu.edu/hayesall/RDN-Boost-Tutorial/blob/master/FatherTest/train/train_facts.txt)
   
   ```text
-  male(mrbennet).
-  male(mrlucas).
-  male(darcy).
-  childof(mrbennet,elizabeth).
-  childof(mrsbennet,elizabeth).
-  childof(mrbennet,jane).
-  childof(mrsbennet,jane).
-  childof(mrlucas,charlotte).
-  childof(mrslucas,charlotte).
-  siblingof(jane,elizabeth).
-  siblingof(elizabeth,jane).
+  male(jamespotter).
+  male(harrypotter).
+  male(arthurweasley).
+  male(ronweasley).
+  male(fredweasley).
+  male(georgeweasley).
+  siblingof(ronweasley,fredweasley).
+  siblingof(ronweasley,georgeweasley).
+  siblingof(ronweasley,ginnyweasley).
+  siblingof(fredweasley,ronweasley).
+  siblingof(fredweasley,georgeweasley).
+  siblingof(fredweasley,ginnyweasley).
+  siblingof(georgeweasley,ronweasley).
+  siblingof(georgeweasley,fredweasley).
+  siblingof(georgeweasley,ginnyweasley).
+  siblingof(ginnyweasley,ronweasley).
+  siblingof(ginnyweasley,fredweasley).
+  siblingof(ginnyweasley,georgeweasley).
+  childof(jamespotter,harrypotter).
+  childof(lilypotter,harrypotter).
+  childof(arthurweasley,ronweasley).
+  childof(mollyweasley,ronweasley).
+  childof(arthurweasley,fredweasley).
+  childof(mollyweasley,fredweasley).
+  childof(arthurweasley,georgeweasley).
+  childof(mollyweasley,georgeweasley).
+  childof(arthurweasley,ginnyweasley).
+  childof(mollyweasley,ginnyweasley).
+  ...
   ```
 
 [Table of Contents](#table-of-contents) - [Wiki](Home)
@@ -152,12 +168,12 @@ There's one more piece we need: the _background_.
   // Parameters
   setParam: maxTreeDepth=3.
   setParam: nodeSize=1.
-  setParam: numOfClauses=4.
+  setParam: numOfClauses=8.
   // Modes
   mode: male(+name).
   mode: childof(+name,+name).
   mode: siblingof(+name,-name).
-  mode: fatherOf(+name,+name).
+  mode: father(+name,+name).
   ```
 
 Enter the directory and run the jar file to train the model.
