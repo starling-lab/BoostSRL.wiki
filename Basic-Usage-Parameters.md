@@ -1,11 +1,36 @@
-## Part 3 in a Series on BoostSRL
+Author: Tushar Khot
 
-[Previous Page](File-Structure) - [Wiki](Home) - [Next Page](Advanced-Usage-Parameters)
+Note that this is for learning a RDN. The basic version boosts a single conditional relational probability distribution. 
 
----
+Simple Usage
 
-### Table of Contents:
+  java -cp WILL.jar edu.wisc.cs.Boosting.RDN.RunBoostedRDN [Args]
 
-1. [Background](#background)
 
----
+Args
+
+Usage:
+    -l : Use this flag, if you want to enable learning.
+    -i : Use this flag, if you want to enable inference.
+    -noBoost : Use this flag, if you dont want to use Boosting.
+    -train <Training directory> : Path to the training directory
+           in WILL format.
+    -test <Testing directory> : Path to the testing directory in
+          WILL format.
+    -model <Model directory> : Path to the directory with the
+           stored models[or where they will be stored]. Default
+           location: "Training directory"/models
+    -target <target predicates> : Comma separated list of
+            predicates that need to be learned/inferred.
+    -trees <Number of trees>: Number of Boosting trees. Default: 20.
+            Ignored if noBoost is set.
+    -step <Step Length>: Default step length for functional
+          gradient. Default: 1.
+    -modelSuffix <suffix> All the trees/models are saved with this 
+          suffix appended to the filenames.
+    -aucJarPath <path to auc.jar>. If this is not set correctly, 
+                 AUC values are not computed.
+    -testNegPosRatio <Negative/Positive ratio>: Ratio of
+                     negatives to positive for testing. Default: 2.
+                     Set to -1 to disable sampling.  
+    
