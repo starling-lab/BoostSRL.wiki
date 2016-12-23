@@ -1,11 +1,15 @@
-## Part 2 in a Series on BoostSRL
+A folder "train" that contains
 
-[Previous Page](Getting-Started) - [Wiki](Home) - [Next Page](Basic-Usage-Parameters)
 
----
+train_bk.txt : Background Knowledge.
+train_facts.txt : Facts
+train_pos.txt : Positive examples
+train_neg.txt : Negative examples
 
-### Table of Contents:
 
-1. [Background](#background)
+A folder "test" that contains:
 
----
+test_bk.txt : Background Knowledge.
+test_facts.txt : Facts
+test_pos.txt : Positive examples
+test_neg.txt : Negative examples
