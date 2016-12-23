@@ -1,4 +1,4 @@
-Author: Tushar Khot
+Authors: Tushar Khot, Sriraam Natarajan
 
 Note that this is for learning a RDN. The basic version boosts a single conditional relational probability distribution. 
 
