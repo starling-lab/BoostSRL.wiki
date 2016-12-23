@@ -20,7 +20,7 @@ Usage:
 
     -test <Testing directory> : Path to the testing directory in predicate logic format format.
    
- -model <Model directory> : Path to the directory with the
+    -model <Model directory> : Path to the directory with the
            stored models[or where they will be stored]. Default
            location: "Training directory"/models
 
