@@ -2,7 +2,7 @@
 
 Sriraam Natarajan, Tushar Khot, Kristian Kersting and Jude Shavlik, Boosted Statistical Relational Learners: From Benchmarks to Data-Driven Medicine . SpringerBriefs in Computer Science, ISBN: 978-3-319-13643-1, 2015 
 
-**Starting out with BoostSRL**
+**BoostSRL Basics**
   1. [Getting Started](wiki/Getting-Started)
   2. [File Structure](wiki/File-Structure)
   3. [Basic Usage Parameters](wiki/Basic-Usage-Parameters)
@@ -10,14 +10,14 @@ Sriraam Natarajan, Tushar Khot, Kristian Kersting and Jude Shavlik, Boosted Stat
   5. [Basic Modes Guide](wiki/Basic-Modes-Guide)
   6. [Advanced Modes Guide](wiki/Advanced-Modes-Guide)
 
-**Extending BoostSRL**
+**Deep dive into BoostSRL**
   1. Default (RDN-Boost)
   2. MLN-Boost
   3. [Regression](wiki/Regression)
   4. Soft Margin
   5. [Learning with Advice](wiki/Knowledge-based-Probabilistic-Logic-Learning)
   6. Approximate Counting
-  7. One-class Classification
+  7. One-class Classification (to be updated)
 
 **Datasets**
   1. IMDB
