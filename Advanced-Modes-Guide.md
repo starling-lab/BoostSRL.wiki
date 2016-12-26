@@ -4,8 +4,6 @@
 
 ---
 
-### Table of Contents:
-
 For a more advanced tutorial on modes refer to the presentation: [Advanced modes usage](http://pages.cs.wisc.edu/~tushar/rdnboost/ModeGuide.pptx)
 
 ---
