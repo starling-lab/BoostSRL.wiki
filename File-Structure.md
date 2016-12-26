@@ -9,6 +9,7 @@ train_pos.txt : Positive examples
 
 train_neg.txt : Negative examples
 
+------------------
 
 A folder "test" that contains:
 
