@@ -1,6 +1,6 @@
 ## Part 6 in a Series on BoostSRL
 
-[Basic-Modes-Guide](Basic-Modes-Guide) - [Wiki](Home) - Next Page
+[Previous Page](Basic-Modes-Guide) - [Wiki](Home) - Next Page
 
 ---
 
