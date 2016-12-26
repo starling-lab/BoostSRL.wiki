@@ -40,6 +40,6 @@ bridger: has_car/2.
 
 The number after the / sign indicates the number of parameters of that predicate.
 
-Feel free to contact us if your particular mode file does not work.
+Feel free to contact us if your particular mode file does not work [contact](http://www.indiana.edu/~iustarai/people.html)
 
 
