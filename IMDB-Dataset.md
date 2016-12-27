@@ -4,6 +4,6 @@
 
 by: Nandini Ramanan, Alexander L. Hayes
 
-Previous Page - [Wiki](Home) - Next Page
+Previous Page - [Wiki](Home) - [Next Page](Cora-Dataset)
 
 ---
