@@ -20,10 +20,10 @@ Sriraam Natarajan, Tushar Khot, Kristian Kersting and Jude Shavlik, Boosted Stat
   7. One-class Classification (to be updated)
 
 **Datasets**
-  1. IMDB
-  2. Cora
-  3. uw_cse
+  1. [IMDB](wiki/IMDB-Dataset)
+  2. [Cora](wiki/Cora-Dataset)
+  3. [UW-CSE](wiki/UW-CSE-Dataset)
   4. [CiteSeer](wiki/CiteSeer-Dataset)
-  5. webkb
-  6. toy_cancer
-  7. Boston Housing
+  5. [WebKB](wiki/WebKB-Dataset)
+  6. [Toy Cancer](wiki/Toy-Cancer-Dataset)
+  7. [Boston Housing](wiki/Boston-Housing-Dataset)
