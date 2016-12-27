@@ -1,4 +1,4 @@
-## Part 5 in a Series on BoostSRL
+## Part 5 of BoostSRL Basics
 
 by: Sriraam Natarajan
 
