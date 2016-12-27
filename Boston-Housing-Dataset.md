@@ -46,13 +46,57 @@ Features:
 
 ### Download
 
-
 Download: [Boston-Housing.zip](https://github.com/boost-starai/BoostSRL-Datasets/blob/master/Boston-Housing/Boston-Housing.zip?raw=true) (25.4 KB)
 
 md5sum: a1a1bae131b3cd4bac992c14b7402dd3
 
 sha256sum: 7e21b7be5d2ce83642873966af9f729a776b5d5a443d00dc9e39103fc3d5ff1b
 
+
+[Table of Contents](#table-of-contents) - [Wiki](Home)
+
+---
+
+### Setup
+
+**Linux/Mac:**
+
+1. After downloading, unzip CiteSeer.zip
+  
+  `unzip Boston-Housing.zip`
+
+2. If you're using a jar file, move it into the Boston-Housing directory:
+  
+  `mv (jar file) Boston-Housing/`
+
+3. For learning/inference, full explanations are available on the ["Regression Tutorial"](https://github.com/boost-starai/BoostSRL/wiki/Regression). Commands are also listed below.
+
+  * Learning: `java -cp BoostSRL.jar edu.wisc.cs.will.Boosting.Regression.RunBoostedRegressionTrees -reg -l -train train/ -target medv -trees 20`
+
+  * Inference: `java -cp BoostSRL.jar edu.wisc.cs.will.Boosting.Regression.RunBoostedRegressionTrees -i -test test/ -target medv -model train/models/ -trees 20`
+
+[Table of Contents](#table-of-contents) - [Wiki](Home)
+
+---
+
+### Modes
+
+```text
+mode: crim(+id,#varsrim).
+mode: zn(+id,#varzn).
+mode: indus(+id,#varindus).
+mode: chas(+id,#varchas).
+mode: nox(+id,#varnox).
+mode: rm(+id,#varrm).
+mode: age(+id,#varage).
+mode: dis(+id,#vardis).
+mode: rad(+id,#varrad).
+mode: tax(+id,#vartax).
+mode: ptratio(+id,#varptrat).
+mode: b(+id,#varb).
+mode: lstat(+id,#varlstat).
+mode: medv(+id).
+```
 
 [Table of Contents](#table-of-contents) - [Wiki](Home)
 
