@@ -8,6 +8,10 @@ Previous Page - [Wiki](Home) - Next Page
 
 ### Table of Contents:
 
+1. [Overview](#overview)
+2. [Preparing Data for Regression](#preparing-data-for-regression)
+3. [Usage Commands](#usage-commands)
+
 ---
 
 ### Overview
@@ -16,5 +20,42 @@ Previous Page - [Wiki](Home) - Next Page
 
 Regression is a technique in statistics and machine learning that attempts to find the relation between a dependent variable and an independent variable. Imagine graphing features as points on a coordinate plane, then fitting a line to show how the variables influence one another.
 
+The type of regression implemented here is "**LSBoost Tree Boosting**," which learns a series of boosted regression trees and aims to minimize a loss function on the previous tree's error each time.
+
+Loss function: `L(y,F(x)) = (y - F(x))^2`
+
+[Table of Contents](#table-of-contents) - [Wiki](Home)
+
 ---
 
+### Preparing Data for Regression
+
+1. Facts
+
+  BoostSRL regression cannot currently handle continuous features (this will be fixed in a future version). In order to input facts into BoostSRL, we need to discretize the continuous features using [Weka](http://www.cs.waikato.ac.nz/ml/weka/). For example: we discretize the Boston dataset using equal frequency 10-bins on these features: *Crim, Indus, Nox, Rm, Age, Dis, Ptratio, B, and Lstat.*
+
+2. Positive Examples
+
+  The target predicate *medv(exampleid,targetvalue)* should be wrapped inside the predicate *regressionExample()*.
+
+  For example: the target predicate for the Boston Dataset is *medv(exampleid,targetvalue)*, so the target example will be *regressionExample(medb(exampleid,targetvalue)).*
+
+3. Negative Examples
+
+  There are no negative examples in regression. Because of this, an empty file named `train_neg.txt` should be provided to show that there are none.
+
+[Table of Contents](#table-of-contents) - [Wiki](Home)
+
+---
+
+### Usage Commands
+
+1. Learning:
+
+  `java -cp BoostSRL.jar edu.wisc.cs.will.Boosting.Regression.RunBoostedRegressionTrees -reg -l -train train/ -target medv -trees 20`
+
+2. Inference:
+
+  `java -cp BoostSRL.jar edu.wisc.cs.will.Boosting.Regression.RunBoostedRegressionTrees -i -test test/ -target medv -model train/models/ -trees 20`
+
+[Table of Contents](#table-of-contents) - [Wiki](Home)
