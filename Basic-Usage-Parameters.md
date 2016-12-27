@@ -1,4 +1,10 @@
-Authors: Tushar Khot, Sriraam Natarajan
+## Part 3 in a Series on BoostSRL
+
+By: Tushar Khot, Sriraam Natarajan
+
+[Previous Page](File-Structure) - [Wiki](Home) - [Next Page](Advanced-Usage-Parameters)
+
+---
 
 Note that this is for learning a RDN. The basic version boosts a single conditional relational probability distribution. 
 
