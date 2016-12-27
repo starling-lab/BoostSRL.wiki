@@ -11,12 +11,12 @@ Sriraam Natarajan, Tushar Khot, Kristian Kersting and Jude Shavlik, Boosted Stat
   6. [Advanced Modes Guide](wiki/Advanced-Modes-Guide)
 
 **Deep dive into BoostSRL**
-  1. Default (RDN-Boost)
-  2. MLN-Boost
+  1. [Default (RDN-Boost)](wiki/RDN-Boost)
+  2. [MLN-Boost](wiki/MLN-Boost)
   3. [Regression](wiki/Regression)
   4. [Cost-sensitive SRL](wiki/Cost-sensitive SRL)
   5. [Learning with Advice](wiki/Knowledge-based-Probabilistic-Logic-Learning)
-  6. Approximate Counting
+  6. [Approximate Counting](wiki/Approximate Counting)
   7. One-class Classification (to be updated)
 
 **Datasets**
