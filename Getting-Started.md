@@ -10,7 +10,7 @@ Previous Page - [Wiki](Home) - [Next Page](File-Structure)
 
 1. [Background](#background)
 2. [Setup as Tables](#setup-as-tables)
-3. [From Tables to First-order Predicate Logic Notation](#from-tables-to-first---order-predicate-logic-notation)
+3. [From Tables to First-order Predicate Logic Notation](#from-tables-to-first-order-predicate-logic-notation)
 4. [Training a Model](#training-a-model)
 5. [Testing a Model](#testing-a-model)
 
