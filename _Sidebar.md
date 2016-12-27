@@ -1,7 +1,27 @@
 [Home](Home)
 
-1. [BoostSRL Basics](Getting-Started)
+**BoostSRL Basics**
+  1. [Getting Started](wiki/Getting-Started)
+  2. [File Structure](wiki/File-Structure)
+  3. [Basic Usage Parameters](wiki/Basic-Usage-Parameters)
+  4. [Advanced Usage Parameters](wiki/Advanced-Usage-Parameters)
+  5. [Basic Modes Guide](wiki/Basic-Modes-Guide)
+  6. [Advanced Modes Guide](wiki/Advanced-Modes-Guide)
 
-2. [Deep dive into BoostSRL](RDN-Boost)
+**Deep dive into BoostSRL**
+  1. [Default (RDN-Boost)](wiki/RDN-Boost)
+  2. [MLN-Boost](wiki/MLN-Boost)
+  3. [Regression](wiki/Regression)
+  4. [Cost-sensitive SRL](wiki/Cost-sensitive SRL)
+  5. [Learning with Advice](wiki/Knowledge-based-Probabilistic-Logic-Learning)
+  6. [Approximate Counting](wiki/Approximate Counting)
+  7. One-class Classification (to be updated)
 
-3. [Datasets](IMDB-Dataset)
+**Datasets**
+  1. [IMDB](wiki/IMDB-Dataset)
+  2. [Cora](wiki/Cora-Dataset)
+  3. [UW-CSE](wiki/UW-CSE-Dataset)
+  4. [CiteSeer](wiki/CiteSeer-Dataset)
+  5. [WebKB](wiki/WebKB-Dataset)
+  6. [Toy Cancer](wiki/Toy-Cancer-Dataset)
+  7. [Boston Housing](wiki/Boston-Housing-Dataset)
