@@ -21,17 +21,39 @@ by: Navdeep Kaur, Alexander L. Hayes
 
 This dataset concerns housing values in Boston suburbs. It's based on the "[Boston Housing Dataset](https://archive.ics.uci.edu/ml/datasets/Housing)" from _University of California, Irvine_, which in turn was taken from the StatLib library maintained at _Carnegie Mellon University_.
 
-The target is `medv` (median value of owner-occupied homes in terms of thousands of dollars)
+The target is `medv`: median value of owner-occupied homes in terms of thousands of dollars ($1000s).
 
 Features:
 
-1. `CRIM`: per-capita crime rate by town.
-2. `ZN`: proportion of residential land zoned for lots over 25,000 sq.ft.
-3. `INDUS`: proportion of non-retail business acres per town.
-4. `CHAS`: Charles River dummy variable (=1 if tract bounds river; 0 otherwise)
-5. `NOX`: nitric oxides concentration (parts per 10 million)
-6. `RM`: average number of rooms per dwelling.
-7. `AGE`: proportion of owner-occupied units built prior to 1940.
-8. `DIS`: weighted distances to five Boston employment centres.
-9. `RAD`: index of accessibility to radial highways.
-10. `TAX`: full-value property-tax rate per $10,000.
+1. `crim`: per-capita crime rate by town.
+2. `zn`: proportion of residential land zoned for lots over 25,000 sq.ft.
+3. `indus`: proportion of non-retail business acres per town.
+4. `chas`: Charles River dummy variable (=1 if tract bounds river; 0 otherwise)
+5. `nox`: nitric oxides concentration (parts per 10 million)
+6. `rm`: average number of rooms per dwelling.
+7. `age`: proportion of owner-occupied units built prior to 1940.
+8. `dis`: weighted distances to five Boston employment centres.
+9. `rad`: index of accessibility to radial highways.
+10. `tax`: full-value property-tax rate per $10,000.
+11. `ptratio`: pupil-teacher ratio by town.
+12. `b`: 1000(Bk-0.63)^2 where Bk is the proportion of black people by town.
+13. `lsat`: percent lower status of the population.
+14. `medv`: median value of owner-occupied homes in terms of thousands of dollars ($1000s).
+
+[Table of Contents](#table-of-contents) - [Wiki](Home)
+
+---
+
+### Download
+
+
+Download: [Boston-Housing.zip](https://github.com/boost-starai/BoostSRL-Datasets/blob/master/Boston-Housing/Boston-Housing.zip?raw=true) (25.4 KB)
+
+md5sum: a1a1bae131b3cd4bac992c14b7402dd3
+
+sha256sum: 7e21b7be5d2ce83642873966af9f729a776b5d5a443d00dc9e39103fc3d5ff1b
+
+
+[Table of Contents](#table-of-contents) - [Wiki](Home)
+
+---
