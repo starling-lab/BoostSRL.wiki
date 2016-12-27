@@ -16,11 +16,9 @@ Previous Page - [Wiki](Home) - Next Page
 
 ### Overview
 
-*This tutorial is based on the [Boston Housing Dataset](Boston-Housing-Dataset). The results will not be perfect because the data is non-relational, but this shows that BoostSRL can handle regression with this type of data.*
+Regression is a technique in statistics and machine learning that attempts to find the relation between one (or more) dependent variable(s) and an independent variable. Imagine graphing features as points on a coordinate plane, then fitting a line to show how the variables influence one another. The benefit of using relational regression is the ability to easily handle high-dimensional attributes without necessarily projecting them into the same space. Furthermore, we can learn the relationship between examples and control whether they are dependent or independent on one another.
 
-Regression is a technique in statistics and machine learning that attempts to find the relation between a dependent variable and an independent variable. Imagine graphing features as points on a coordinate plane, then fitting a line to show how the variables influence one another.
-
-The type of regression implemented here is "**LSBoost Tree Boosting**," which learns a series of boosted regression trees and aims to minimize a loss function on the previous tree's error each time.
+The type of regression implemented here is "**Least Square Error Tree Boosting** (LSTree Boosting)," which learns a series of boosted regression trees and aims to minimize the error of the previous tree.
 
 Loss function: `L(y,F(x)) = (y - F(x))^2`
 
@@ -32,7 +30,7 @@ Loss function: `L(y,F(x)) = (y - F(x))^2`
 
 1. Facts
 
-  BoostSRL regression cannot currently handle continuous features (this will be implemented in a future version). In order to input facts into BoostSRL, we need to discretize the continuous features using [Weka](http://www.cs.waikato.ac.nz/ml/weka/). For example: we discretize the Boston dataset using equal frequency 10-bins on these features: *Crim, Indus, Nox, Rm, Age, Dis, Ptratio, B, and Lstat.*
+  BoostSRL regression cannot explicitly handle continuous features (this will be implemented in a future version). In order to input facts into BoostSRL, we need to discretize the continuous features using either [precomputes](Advanced-Modes-Guide) or tools like [Weka](http://www.cs.waikato.ac.nz/ml/weka/). For example: we discretize the Boston dataset using equal frequency 10-bins on these features: *Crim, Indus, Nox, Rm, Age, Dis, Ptratio, B, and Lstat.*
 
   ```text
 crim(id143,8).
