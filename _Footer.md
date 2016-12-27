@@ -1,1 +1,1 @@
-[Home](Home) | [Website](http://indiana.edu/~iustarai/) | [Download](https://github.com/boost-starai/BoostSRL-VersionHistory)
+[Wiki](Home) | [Website](http://indiana.edu/~iustarai/) | [Download](https://github.com/boost-starai/BoostSRL-VersionHistory)
