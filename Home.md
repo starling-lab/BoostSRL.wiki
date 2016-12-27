@@ -19,7 +19,7 @@ Sriraam Natarajan, Tushar Khot, Kristian Kersting and Jude Shavlik, Boosted Stat
   4. [Cost-sensitive SRL](wiki/Cost-sensitive SRL)
   5. [Learning with Advice](wiki/Knowledge-based-Probabilistic-Logic-Learning)
   6. [Approximate Counting](wiki/Approximate Counting)
-  7. One-class Classification (to be updated)
+  7. One-class Classification (coming soon)
 
 **Datasets**
   1. [IMDB](wiki/IMDB-Dataset)
