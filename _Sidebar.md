@@ -1,6 +1,9 @@
-[Home](Home)
+**BoostSRL Wiki**
 
-**BoostSRL Basics**
+1. **Home**
+  1. [BoostSRL Wiki](Home)
+
+1. **BoostSRL Basics**
   1. [Getting Started](wiki/Getting-Started)
   2. [File Structure](wiki/File-Structure)
   3. [Basic Usage Parameters](wiki/Basic-Usage-Parameters)
@@ -8,7 +11,7 @@
   5. [Basic Modes Guide](wiki/Basic-Modes-Guide)
   6. [Advanced Modes Guide](wiki/Advanced-Modes-Guide)
 
-**Deep dive into BoostSRL**
+2. **Deep dive into BoostSRL**
   1. [Default (RDN-Boost)](wiki/RDN-Boost)
   2. [MLN-Boost](wiki/MLN-Boost)
   3. [Regression](wiki/Regression)
@@ -17,7 +20,7 @@
   6. [Approximate Counting](wiki/Approximate Counting)
   7. One-class Classification (to be updated)
 
-**Datasets**
+3. **Datasets**
   1. [IMDB](wiki/IMDB-Dataset)
   2. [Cora](wiki/Cora-Dataset)
   3. [UW-CSE](wiki/UW-CSE-Dataset)
