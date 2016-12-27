@@ -61,7 +61,7 @@ sha256sum: 7e21b7be5d2ce83642873966af9f729a776b5d5a443d00dc9e39103fc3d5ff1b
 
 **Linux/Mac:**
 
-1. After downloading, unzip CiteSeer.zip
+1. After downloading, unzip Boston-Housing.zip
   
   `unzip Boston-Housing.zip`
 
