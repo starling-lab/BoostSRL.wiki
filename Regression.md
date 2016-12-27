@@ -22,6 +22,8 @@ The type of regression implemented here is "**Least Square Error Tree Boosting**
 
 Loss function: `L(y,F(x)) = (y - F(x))^2`
 
+![least square error function, showing the result of the functional derivation of phi minus phi hat with respect to phi](https://github.com/boost-starai/BoostSRL-TutorialFiles/blob/master/images/LSBoostRegression.png "least square error function, showing the result of the functional derivation of phi minus phi hat with respect to phi")
+
 [Table of Contents](#table-of-contents) - [Wiki](Home)
 
 ---
