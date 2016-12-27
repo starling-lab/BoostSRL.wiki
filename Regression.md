@@ -34,15 +34,47 @@ Loss function: `L(y,F(x)) = (y - F(x))^2`
 
   BoostSRL regression cannot currently handle continuous features (this will be fixed in a future version). In order to input facts into BoostSRL, we need to discretize the continuous features using [Weka](http://www.cs.waikato.ac.nz/ml/weka/). For example: we discretize the Boston dataset using equal frequency 10-bins on these features: *Crim, Indus, Nox, Rm, Age, Dis, Ptratio, B, and Lstat.*
 
+  ```text
+zn(id257,90).
+nox(id314,1).
+nox(id280,2).
+indus(id124,8).
+tax(id202,348).
+tax(id267,264).
+tax(id6,222).
+nox(id357,9).
+age(id25,7).
+rm(id131,2).
+nox(id217,1).
+indus(id206,6).
+ptratio(id295,1).
+rm(id143,9).
+nox(id294,5).
+...(etc.)
+  ```
+
 2. Positive Examples
 
   The target predicate *medv(exampleid,targetvalue)* should be wrapped inside the predicate *regressionExample()*.
 
   For example: the target predicate for the Boston Dataset is *medv(exampleid,targetvalue)*, so the target example will be *regressionExample(medb(exampleid,targetvalue)).*
 
+  ```text
+regressionExample(medv(id60),19.6).
+regressionExample(medv(id70),20.9).
+regressionExample(medv(id63),22.2).
+regressionExample(medv(id207),24.4).
+regressionExample(medv(id153),15.3).
+...(etc.)
+  ```
+
 3. Negative Examples
 
   There are no negative examples in regression. Because of this, an empty file named `train_neg.txt` should be provided to show that there are none.
+
+```text
+
+```
 
 [Table of Contents](#table-of-contents) - [Wiki](Home)
 
