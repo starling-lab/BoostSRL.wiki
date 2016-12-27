@@ -1,4 +1,4 @@
-## Part 6 in a Series on BoostSRL
+## Part 6 of BoostSRL Basics
 
 by: Tushar Khot
 
