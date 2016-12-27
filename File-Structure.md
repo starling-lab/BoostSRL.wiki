@@ -1,4 +1,4 @@
-## Part 2 in a Series on BoostSRL
+## Part 2 of BoostSRL Basics
 
 by: Tushar Khot, Alexander L. Hayes
 
