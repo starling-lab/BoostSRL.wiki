@@ -1,4 +1,4 @@
-# Knowledge-based Probabilistic Logic Learning
+## Learning with Advice
 
 by: [Phillip Odom](http://homes.soic.indiana.edu/phodom/)
 
