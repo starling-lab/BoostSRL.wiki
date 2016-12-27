@@ -2,7 +2,7 @@
 
 **All Datasets:** [boost-starai/BoostSRL-Datasets](https://github.com/boost-starai/BoostSRL-Datasets)
 
-by: Nandini Ramanan, Alexander L. Hayes
+by: Navdeep Kaur, Alexander L. Hayes
 
 [Previous Page](Toy-Cancer-Dataset) - [Wiki](Home) - Next Page
 
