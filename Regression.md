@@ -55,7 +55,7 @@ lstat(id150,5).
 
   The target predicate *medv(exampleid,targetvalue)* should be wrapped inside the predicate *regressionExample()*.
 
-  For example: the target predicate for the Boston Dataset is *medv(exampleid,targetvalue)*, so the target example will be *regressionExample(medb(exampleid,targetvalue)).*
+  For example: the target predicate for the Boston Dataset is *medv(exampleid,targetvalue)*, so the target example will be *regressionExample(medv(exampleid),targetvalue).*
 
   ```text
 regressionExample(medv(id60),19.6).
