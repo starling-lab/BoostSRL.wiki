@@ -2,6 +2,8 @@
 
 by: [Phillip Odom](http://homes.soic.indiana.edu/phodom/)
 
+Previous Page - [Wiki](Home) - Next Page
+
 ---
 
 ### Table of Contents:
@@ -9,8 +11,6 @@ by: [Phillip Odom](http://homes.soic.indiana.edu/phodom/)
 1. [Background](#background)
 2. [Advice](#advice)
 3. [Parameters](#kbpll-parameters)
-
-Previous Page - [Wiki](Home) - Next Page
 
 ---
 
