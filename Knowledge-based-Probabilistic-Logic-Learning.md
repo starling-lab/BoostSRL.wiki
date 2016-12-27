@@ -1,11 +1,10 @@
-### Knowledge-based Probabilistic Logic Learning
-_Part 2 in a series on RDN-Boost_
+# Knowledge-based Probabilistic Logic Learning
 
 by: [Phillip Odom](http://homes.soic.indiana.edu/phodom/)
 
 ---
 
-##### Table of Contents:
+### Table of Contents:
 
 1. [Background](#background)
 2. [Advice](#advice)
@@ -15,7 +14,7 @@ Previous Page - [Wiki](Home) - Next Page
 
 ---
 
-##### Background
+### Background
 
 **Knowledge-based Probabilistic Logic Learning (KBPLL)** learns a model using training data and expert advice, extending Relational Functional Gradient Boosting (RFGB).
 
@@ -43,7 +42,7 @@ The key notion behind RFGB is to calculate the current error (gradient) in the m
 
 ---
 
-##### Advice
+### Advice
 
 Advice preferences are specified in a single file, and each piece of advice is specified in three lines.
 
@@ -81,7 +80,7 @@ Advice is compiled into a single value for every example. This is written to the
 
 ---
 
-##### KBPLL Parameters
+### KBPLL Parameters
 
 Two key parameters: `-adviceFile` and `-adviceWt`
 
