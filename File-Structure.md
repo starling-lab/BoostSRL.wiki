@@ -1,5 +1,7 @@
 ## Part 2 in a Series on BoostSRL
 
+by: Tushar Khot, Alexander L. Hayes
+
 [Previous Page](Getting-Started) - [Wiki](Home) - [Next Page](Basic-Usage-Parameters)
 
 ---
