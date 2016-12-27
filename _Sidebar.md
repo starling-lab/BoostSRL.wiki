@@ -18,7 +18,7 @@
   4. [Cost-sensitive SRL](wiki/Cost-sensitive SRL)
   5. [Learning with Advice](wiki/Knowledge-based-Probabilistic-Logic-Learning)
   6. [Approximate Counting](wiki/Approximate Counting)
-  7. One-class Classification (to be updated)
+  7. One-class Classification (coming soon)
 
 3. **Datasets**
   1. [IMDB](wiki/IMDB-Dataset)
