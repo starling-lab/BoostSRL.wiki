@@ -72,9 +72,9 @@ regressionExample(medv(id153),15.3).
 
   There are no negative examples in regression. Because of this, an empty file named `train_neg.txt` should be provided to show that there are none.
 
-```text
+  ```text
 
-```
+  ```
 
 [Table of Contents](#table-of-contents) - [Wiki](Home)
 
