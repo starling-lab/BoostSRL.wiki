@@ -1,7 +1,7 @@
 [Home](Home)
 
-[BoostSRL Basics](Getting-Started)
+  * [BoostSRL Basics](Getting-Started)
 
-[Deep dive into BoostSRL](RDN-Boost)
+  * [Deep dive into BoostSRL](RDN-Boost)
 
-[Datasets](IMDB Dataset)
+  * [Datasets](IMDB Dataset)
