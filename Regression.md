@@ -32,7 +32,7 @@ Loss function: `L(y,F(x)) = (y - F(x))^2`
 
 1. Facts
 
-  BoostSRL regression cannot currently handle continuous features (this will be fixed in a future version). In order to input facts into BoostSRL, we need to discretize the continuous features using [Weka](http://www.cs.waikato.ac.nz/ml/weka/). For example: we discretize the Boston dataset using equal frequency 10-bins on these features: *Crim, Indus, Nox, Rm, Age, Dis, Ptratio, B, and Lstat.*
+  BoostSRL regression cannot currently handle continuous features (this will be implemented in a future version). In order to input facts into BoostSRL, we need to discretize the continuous features using [Weka](http://www.cs.waikato.ac.nz/ml/weka/). For example: we discretize the Boston dataset using equal frequency 10-bins on these features: *Crim, Indus, Nox, Rm, Age, Dis, Ptratio, B, and Lstat.*
 
   ```text
 zn(id257,90).
