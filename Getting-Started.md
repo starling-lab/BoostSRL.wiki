@@ -81,7 +81,7 @@ A few things to consider during the transition:
 
 The target we want to learn is _father(x,y)_. To learn this rule, the algorithm learns a decision tree that most effectively splits the positive and negative examples. This example is fairly small, and hence a few trees should suffice. However, for more complex problems we need more trees to learn a robust model. In most of our experiments, we use at least 20 trees. 
 
-> _Positive Examples_ [View](https://github.iu.edu/hayesall/RDN-Boost-Tutorial/blob/master/FatherTest/train/train_pos.txt)
+> _Positive Examples_ [View](https://github.com/boost-starai/BoostSRL-TutorialFiles/blob/master/Father/train/train_pos.txt)
   
   ```text
   father(harrypotter,jamespotter).
@@ -91,7 +91,7 @@ The target we want to learn is _father(x,y)_. To learn this rule, the algorithm 
   ...
   ```
 
-> _Negative Examples_ [View](https://github.iu.edu/hayesall/RDN-Boost-Tutorial/blob/master/FatherTest/train/train_neg.txt)
+> _Negative Examples_ [View](https://github.com/boost-starai/BoostSRL-TutorialFiles/blob/master/Father/train/train_neg.txt)
   
   ```text
   father(harrypotter,mollyweasley).
@@ -108,7 +108,7 @@ The target we want to learn is _father(x,y)_. To learn this rule, the algorithm 
   ...
   ```
 
-> _Facts_ [View](https://github.iu.edu/hayesall/RDN-Boost-Tutorial/blob/master/FatherTest/train/train_facts.txt)
+> _Facts_ [View](https://github.com/boost-starai/BoostSRL-TutorialFiles/blob/master/Father/train/train_facts.txt)
   
   ```text
   male(jamespotter).
@@ -150,7 +150,7 @@ The target we want to learn is _father(x,y)_. To learn this rule, the algorithm 
 
 There's one more piece we need: the _background_.
 
-> _background_ [View](FatherTest/father_bk.txt)
+> _background_ [View](https://github.com/boost-starai/BoostSRL-TutorialFiles/blob/master/Father/background.txt)
 
   ```text
   // Parameters
@@ -210,7 +210,7 @@ _Technically_ we're querying a model for an answer here, but we'll call it the t
 
 2. Outline the facts and "positive examples" to test:
 
-  > _Facts_ [View](https://github.iu.edu/hayesall/RDN-Boost-Tutorial/blob/master/FatherTest/test/test_facts.txt)
+  > _Facts_ [View](https://github.com/boost-starai/BoostSRL-TutorialFiles/blob/master/Father/test/test_facts.txt)
 
   ```text
   male(mrbennet).
@@ -226,7 +226,7 @@ _Technically_ we're querying a model for an answer here, but we'll call it the t
   siblingof(elizabeth,jane).
   ```
 
-  > _Positive Examples_ [View](https://github.iu.edu/hayesall/RDN-Boost-Tutorial/blob/master/FatherTest/test/test_pos.txt)
+  > _Positive Examples_ [View](https://github.com/boost-starai/BoostSRL-TutorialFiles/blob/master/Father/test/test_pos.txt)
 
   In this case, we'll only add the examples we want to test.
 
