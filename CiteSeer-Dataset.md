@@ -1,6 +1,6 @@
 # Dataset 1: CiteSeer
 
-**All Datasets:** [boost-starai/BoostSRL-Datasets](https://github.com/boost-starai/Datasets)
+**All Datasets:** [boost-starai/BoostSRL-Datasets](https://github.com/boost-starai/BoostSRL-Datasets)
 
 by: Nandini Ramanan, Alexander L. Hayes
 
