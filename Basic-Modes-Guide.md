@@ -1,5 +1,7 @@
 ## Part 5 in a Series on BoostSRL
 
+by: Sriraam Natarajan
+
 [Previous Page](Advanced-Usage-Parameters) - [Wiki](Home) - [Next Page](Advanced-Modes-Guide)
 
 ---
