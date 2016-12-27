@@ -1,5 +1,7 @@
 ## Part 6 in a Series on BoostSRL
 
+by: Tushar Khot
+
 [Previous Page](Basic-Modes-Guide) - [Wiki](Home) - Next Page
 
 ---
