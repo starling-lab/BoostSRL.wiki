@@ -1,4 +1,4 @@
-# Dataset 1: CiteSeer
+# Dataset 4: CiteSeer
 
 **All Datasets:** [boost-starai/BoostSRL-Datasets](https://github.com/boost-starai/BoostSRL-Datasets)
 
