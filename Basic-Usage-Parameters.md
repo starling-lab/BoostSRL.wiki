@@ -1,4 +1,4 @@
-## Part 3 in a Series on BoostSRL
+## Part 3 of BoostSRL Basics
 
 By: Tushar Khot, Sriraam Natarajan
 
