@@ -1,4 +1,4 @@
-# Cost-sensitive Statistical Relational learning
+## Cost-sensitive Statistical Relational learning
 
 by: [Shuo Yang](http://homes.soic.indiana.edu/shuoyang/)
 
