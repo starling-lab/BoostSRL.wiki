@@ -8,7 +8,7 @@ Previous Page - [Wiki](Home) - Next Page
 
 ### Background
 
-** Cost-sensitive Statistical Relational learning (CSSRL) ** fulfills the cost-sensitive learning for both standard machine learning domains as well as the statistical relational learning problems.
+**Cost-sensitive Statistical Relational learning (CSSRL)** fulfills the cost-sensitive learning for both standard machine learning domains as well as the statistical relational learning problems.
  
 You may want to consider trying this package if you have one of the following problems:
 
@@ -28,6 +28,8 @@ Shuo Yang, Tushar Khot, Kristian Kersting, Gautam Kunapuli, Kris Hauser and Srir
 
 CSSRL allows you to incorporate the domain knowledge on different weights of positive samples and negative samples by explicit tuning the trade-off between false positive rate and false negative rate. All you need to do is set the parameters alpha and beta which should be set positive values if harsher penalty is needed for the corresponding class, negative values if more tolerance is needed for the corresponding class and zero if there is no special requirements on that class.  
 
--softm should be set to activate the SRFGB learning.
--alpha should be set to assign the weight on false negative examples
--beta should be set to assign the weight on false positive examples
+1. -softm should be set to activate the SRFGB learning.
+
+2. -alpha should be set to assign the weight on false negative examples.
+
+3. -beta should be set to assign the weight on false positive examples.
