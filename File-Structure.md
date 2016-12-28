@@ -43,6 +43,8 @@ This is okay if `train_bk.txt` and `test_bk.txt` both point correctly with: `imp
 
 ### Advanced File Structure
 
+After training/testing, more files will appear. This guide explains what each of them are.
+
 [Table of Contents](#table-of-contents) | [BoostSRL Wiki](Home)
 
 ---
