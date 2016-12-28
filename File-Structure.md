@@ -2,7 +2,7 @@
 
 by: Tushar Khot, Alexander L. Hayes
 
-[Previous Page: "Getting Started"](Getting-Started) | [BoostSRL Wiki](Home) | [Next Page: "Basic Usage Parameters"](Basic-Usage-Parameters)
+[<< "Getting Started"](Getting-Started) | [BoostSRL Wiki](Home) | ["Basic Usage Parameters" >>](Basic-Usage-Parameters)
 
 ---
 
