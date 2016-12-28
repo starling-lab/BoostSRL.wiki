@@ -2,7 +2,7 @@
 
 By: Tushar Khot, Sriraam Natarajan
 
-[Previous Page: "File Structure"](File-Structure) | [BoostSRL Wiki](Home) | [Next Page: "Advanced Usage Parameters"](Advanced-Usage-Parameters)
+[<< "File Structure"](File-Structure) | [BoostSRL Wiki](Home) | ["Advanced Usage Parameters" >>](Advanced-Usage-Parameters)
 
 ---
 
@@ -61,4 +61,4 @@ From the [CiteSeer Dataset](CiteSeer-Dataset):
 
 ---
 
-[Previous Page: "File Structure"](File-Structure) | [BoostSRL Wiki](Home) | [Next Page: "Advanced Usage Parameters"](Advanced-Usage-Parameters)
+[<< "File Structure"](File-Structure) | [BoostSRL Wiki](Home) | ["Advanced Usage Parameters" >>](Advanced-Usage-Parameters)
