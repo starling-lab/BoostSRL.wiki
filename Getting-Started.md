@@ -2,7 +2,7 @@
 
 by: Alexander L. Hayes, Sriraam Natarajan
 
-Previous Page - [Wiki](Home) - [Next Page](File-Structure)
+Previous Page - [Wiki](Home) - [Next Page: "File Structure"](File-Structure)
 
 ---
 
@@ -280,6 +280,8 @@ _Technically_ we're querying a model for an answer here, but we'll call it the t
 [Table of Contents](#table-of-contents) - [Wiki](Home)
 
 ---
+
+Previous Page - [Wiki](Home) - [Next Page: "File Structure"](File-Structure)
 
 <!--
 
