@@ -35,9 +35,9 @@ Three targets are considered:
 
 Download: [CiteSeer.zip](https://github.com/boost-starai/BoostSRL-Datasets/blob/master/CiteSeer/CiteSeer.zip?raw=true) (2.28 MB)
 
-md5sum: 49ef2996558159ef3432bdb4c215f243
+* `md5sum`: 49ef2996558159ef3432bdb4c215f243
 
-sha256sum: a1bb92419f7641761e7c4eec1384c90b3386a7d2ea388d7fb2d72a335bb9a218
+* `sha256sum`: a1bb92419f7641761e7c4eec1384c90b3386a7d2ea388d7fb2d72a335bb9a218
 
 [Table of Contents](#table-of-contents) - [Wiki](Home)
 
@@ -56,7 +56,8 @@ sha256sum: a1bb92419f7641761e7c4eec1384c90b3386a7d2ea388d7fb2d72a335bb9a218
   `mv (jar file) CiteSeer/`
 
 3. Learning:
-  
+
+  * **Learning may take a week on a dataset this large.**
   * `java -jar BoostSRL.jar -l -train train/ -target infield_fauthor,infield_ftitle,infield_fvenue -trees 10`
 
 4. Inference:
