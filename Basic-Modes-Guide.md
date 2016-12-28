@@ -1,4 +1,4 @@
-## Part 5 of BoostSRL Basics
+## BoostSRL Basics Part 5: "Basic Modes Guide"
 
 by: Sriraam Natarajan
 
