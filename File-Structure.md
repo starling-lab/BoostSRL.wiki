@@ -29,6 +29,14 @@ Files that **BoostSRL** operates on are stored in a folder with three things:
   * `test_pos.txt` : Positive examples
   * `test_neg.txt` : Negative examples
 
+Example:
+
+![basic file structure for the Cora dataset](https://github.com/boost-starai/BoostSRL-TutorialFiles/blob/master/images/basicFileStructure.png "basic file structure for the Cora dataset")
+
+*File structure for the [Cora dataset](Cora-Dataset), notice that the background is called "cora_bk.txt" in this example.*
+
+This is okay if `train_bk.txt` and `test_bk.txt` both point correctly with: `import: "../cora_bk.txt".`
+
 [Table of Contents](#table-of-contents) | [Wiki](Home)
 
 ---
