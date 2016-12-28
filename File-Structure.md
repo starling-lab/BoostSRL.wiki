@@ -2,7 +2,7 @@
 
 by: Tushar Khot, Alexander L. Hayes
 
-[Previous Page](Getting-Started) - [Wiki](Home) - [Next Page](Basic-Usage-Parameters)
+[Previous Page: "Getting Started"](Getting-Started) | [BoostSRL Wiki](Home) | [Next Page: "Basic Usage Parameters"](Basic-Usage-Parameters)
 
 ---
 
@@ -37,14 +37,14 @@ Example:
 
 This is okay if `train_bk.txt` and `test_bk.txt` both point correctly with: `import: "../cora_bk.txt".`
 
-[Table of Contents](#table-of-contents) | [Wiki](Home)
+[Table of Contents](#table-of-contents) | [BoostSRL Wiki](Home)
 
 ---
 
 ### Advanced File Structure
 
-[Table of Contents](#table-of-contents) | [Wiki](Home)
+[Table of Contents](#table-of-contents) | [BoostSRL Wiki](Home)
 
 ---
 
-[Previous Page: "Getting Started"](Getting-Started) - [Wiki](Home) - [Next Page: "Basic Usage Parameters"](Basic-Usage-Parameters)
+[Previous Page: "Getting Started"](Getting-Started) | [BoostSRL Wiki](Home) | [Next Page: "Basic Usage Parameters"](Basic-Usage-Parameters)
