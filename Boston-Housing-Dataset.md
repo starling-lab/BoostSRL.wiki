@@ -81,6 +81,8 @@ sha256sum: 7e21b7be5d2ce83642873966af9f729a776b5d5a443d00dc9e39103fc3d5ff1b
 
 ### Modes
 
+Notice that since the values have been discretized, we can treat the values as constants and therefore we can use an octothorpe (#) in the modes file.
+
 ```text
 mode: crim(+id,#varsrim).
 mode: zn(+id,#varzn).
