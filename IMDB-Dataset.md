@@ -4,7 +4,7 @@
 
 by: Nandini Ramanan, Alexander L. Hayes
 
-~Previous Page~ | [BoostSRL Wiki](Home) | [Next Page: "Cora Dataset"](Cora-Dataset)
+Previous Page | [BoostSRL Wiki](Home) | [Next Page: "Cora Dataset"](Cora-Dataset)
 
 ---
 
