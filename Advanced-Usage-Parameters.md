@@ -1,4 +1,4 @@
-## Part 4 of BoostSRL Basics
+## BoostSRL Basics Part 4: "Advanced Usage Parameters"
 
 by: Sriraam Natarajan
 
