@@ -2,7 +2,7 @@
 
 by: Alexander L. Hayes, Sriraam Natarajan
 
-Previous Page - [Wiki](Home) - [Next Page: "File Structure"](File-Structure)
+Previous Page - [Wiki](Home) - [Next Page](File-Structure)
 
 ---
 
