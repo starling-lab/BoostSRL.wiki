@@ -13,7 +13,7 @@ by: Tushar Khot, Alexander L. Hayes
 
 ---
 
-### Basic
+### Basic File Structure
 
 Files that **BoostSRL** operates on are stored in a folder with three things:
 
@@ -41,7 +41,7 @@ This is okay if `train_bk.txt` and `test_bk.txt` both point correctly with: `imp
 
 ---
 
-### Advanced
+### Advanced File Structure
 
 [Table of Contents](#table-of-contents) | [Wiki](Home)
 
