@@ -18,14 +18,20 @@ Previous Page - [Wiki](Home) - [Next Page](File-Structure)
 
 ### Background
 
-Like many things in computer science, usually the best way to learn something is by doing it. Feel free to download a copy of this repository and follow along with this guide!
-
 _Prerequisites:_
   1. some programming experience is recommended
   2. basic shell experience (moving between folders, viewing files)
   3. an Apple/Linux machine (Windows coming soon)
 
 At its core, this is a brief "Inductive Logic Programming" (ILP) tutorial. However, we are learning probabilistic (weighted) clauses. Following any standard logic learner, we assume that the data is structured i.e., consists of objects and relationships between the objects. The goal is to induce a theory (regression trees with logical variables in them) from a set of examples (positive and negative as separate files), facts (values of the attributes and/or relationships) and some background knowledge, all in predicate logic format. More on the background knowledge later. Like a typical ILP learner, ours is a discriminative learner and hence requires both positive and negative examples.
+
+Like many things in computer science, usually the best way to learn something is by doing it.
+
+[Download the data](https://github.com/boost-starai/BoostSRL-TutorialFiles/blob/master/zip-files/Father.zip?raw=true) and a copy of the [jar file](https://github.com/boost-starai/BoostSRL-VersionHistory/blob/master/Version1.0/v1-0.jar?raw=true) and follow along!
+
+1. `unzip Father.zip`
+2. `mv v1.0.jar Father`
+3. `cd Father`
 
 [Table of Contents](#table-of-contents) - [Wiki](Home)
 
