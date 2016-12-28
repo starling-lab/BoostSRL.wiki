@@ -141,4 +141,4 @@ workedunder_2(A, C) :- workedunder(A,D), all(D, workedunder(A,D), AllD), C is le
 
 ---
 
-~Previous Page~ | [BoostSRL Wiki](Home) | [Next Page: "Cora Dataset"](Cora-Dataset)
+Previous Page | [BoostSRL Wiki](Home) | [Next Page: "Cora Dataset"](Cora-Dataset)
