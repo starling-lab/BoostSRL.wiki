@@ -1,4 +1,4 @@
-## Part 6 of BoostSRL Basics
+## BoostSRL Basics Part 6: "Advanced Modes Guide"
 
 by: Tushar Khot
 
