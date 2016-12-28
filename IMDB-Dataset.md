@@ -19,7 +19,7 @@ by: Nandini Ramanan, Alexander L. Hayes
 
 ### Overview
 
-**Internet Movie Database** (IMDB) is an online database of movies, television shows, the actors that star in them, and the people that make them.
+**Internet Movie Database** (IMDB) is an online database of movies, television shows, the actors/actresses that star in them, and the people that make them.
 
 Target:
 
