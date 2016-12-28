@@ -43,7 +43,7 @@ By: Tushar Khot, Sriraam Natarajan
 
 ### Sample Calls:
 
-*See if you can follow along with what each of these are doing:*
+*Try to follow along with what each of these are doing:*
 
 From the [Getting Started](Getting-Started) tutorial:
 
