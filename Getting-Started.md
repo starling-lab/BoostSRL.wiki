@@ -30,7 +30,7 @@ Like many things in computer science, usually the best way to learn something is
 [Download the data](https://github.com/boost-starai/BoostSRL-TutorialFiles/blob/master/zip-files/Father.zip?raw=true) and a copy of the [jar file](https://github.com/boost-starai/BoostSRL-VersionHistory/blob/master/Version1.0/v1-0.jar?raw=true) and follow along!
 
 1. `unzip Father.zip`
-2. `mv v1.0.jar Father`
+2. `mv v1.0.jar Father/BoostSRL.jar`
 3. `cd Father`
 
 [Table of Contents](#table-of-contents) - [Wiki](Home)
