@@ -2,7 +2,7 @@
 
 by: Alexander L. Hayes, Sriraam Natarajan
 
-Previous Page - [Wiki](Home) - [Next Page](File-Structure)
+Previous Page | [BoostSRL Wiki](Home) | [Next Page: "File Structure"](File-Structure)
 
 ---
 
@@ -33,7 +33,7 @@ Like many things in computer science, usually the best way to learn something is
 2. `mv v1.0.jar Father/BoostSRL.jar`
 3. `cd Father`
 
-[Table of Contents](#table-of-contents) - [Wiki](Home)
+[Table of Contents](#table-of-contents) - [BoostSRL Wiki](Home)
 
 ---
 
@@ -70,7 +70,7 @@ Note that the Child and Sibling are multi-arity relations and hence can have set
   Charlotte | Female | - | - | [Jane] | Negative
   Darcy | Male | - | - | [Mr. Bennet] | Negative
 -->
-[Table of Contents](#table-of-contents) - [Wiki](Home)
+[Table of Contents](#table-of-contents) - [BoostSRL Wiki](Home)
 
 ---
 
@@ -148,7 +148,7 @@ The target we want to learn is _father(x,y)_. To learn this rule, the algorithm 
   ...
   ```
 
-[Table of Contents](#table-of-contents) - [Wiki](Home)
+[Table of Contents](#table-of-contents) - [BoostSRL Wiki](Home)
 
 ---
 
@@ -192,7 +192,7 @@ Each tree builds on the error of the previous tree. By combining the trees the m
 
 This tree shows that father(D,E) is most likely to be true when _D_ is the parent of _E_, and _D_ is also male.
 
-[Table of Contents](#table-of-contents) - [Wiki](Home)
+[Table of Contents](#table-of-contents) - [BoostSRL Wiki](Home)
 
 ---
 
@@ -277,11 +277,11 @@ _Technically_ we're querying a model for an answer here, but we'll call it the t
   Mrs. Bennet | Mr. Bennet | 6.111%
   Jane | Elizabeth | 3.200%
 
-[Table of Contents](#table-of-contents) - [Wiki](Home)
+[Table of Contents](#table-of-contents) - [BoostSRL Wiki](Home)
 
 ---
 
-Previous Page - [Wiki](Home) - [Next Page: "File Structure"](File-Structure)
+Previous Page | [BoostSRL Wiki](Home) | [Next Page: "File Structure"](File-Structure)
 
 <!--
 
