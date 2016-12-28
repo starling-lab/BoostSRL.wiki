@@ -1,6 +1,6 @@
 ## Regression
 
-by: Navdeep Kaur
+by: Navdeep Kaur, Kaushik Roy
 
 Previous Page - [Wiki](Home) - Next Page
 
