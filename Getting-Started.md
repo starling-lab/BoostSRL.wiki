@@ -172,8 +172,6 @@ There's one more piece we need: the _background_.
 
 Enter the directory and run the jar file to train the model.
 
-`cd FatherTest`
-
 `java -jar BoostSRL.jar -l -combine -train train/ -target father -trees 10`
 
 First it finds parentOf(A,B):
@@ -286,11 +284,6 @@ _Technically_ we're querying a model for an answer here, but we'll call it the t
 <!--
 
 ### Evaluating Results
-
-1. Your first question is probably: "Why is there a 61% chance that Lily is Harry's father?"
-2. Your second question might be: "Why is there only an 85% chance that James is Harry's father?"
-
-Both questions have the same answer: the most important factor in determining if _A_ is the father of _B_ is that _A_ is a parent of _B_. This is closely followed by the probability that _A_ is male.
 
 Assuming that the only knowledge we have about a person is their parentage, we can be 50-60% accurate in saying they are the father.
 
