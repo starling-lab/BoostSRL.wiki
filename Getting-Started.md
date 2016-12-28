@@ -1,4 +1,4 @@
-## Part 1 of BoostSRL Basics
+## BoostSRL Basics Part 1: "Getting Started"
 
 by: Alexander L. Hayes, Sriraam Natarajan
 
