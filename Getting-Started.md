@@ -2,7 +2,7 @@
 
 by: Alexander L. Hayes, Sriraam Natarajan
 
-Previous Page | [BoostSRL Wiki](Home) | [Next Page: "File Structure"](File-Structure)
+<-- Previous Page | [BoostSRL Wiki](Home) | ["File Structure" -->](File-Structure)
 
 ---
 
