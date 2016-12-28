@@ -1,4 +1,4 @@
-## Part 3 of BoostSRL Basics
+## BoostSRL Basics Part 3: "Basic Usage Parameters"
 
 By: Tushar Khot, Sriraam Natarajan
 
