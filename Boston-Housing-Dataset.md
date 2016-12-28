@@ -48,9 +48,9 @@ Features:
 
 Download: [Boston-Housing.zip](https://github.com/boost-starai/BoostSRL-Datasets/blob/master/Boston-Housing/Boston-Housing.zip?raw=true) (25.4 KB)
 
-md5sum: a1a1bae131b3cd4bac992c14b7402dd3
+* `md5sum`: a1a1bae131b3cd4bac992c14b7402dd3
 
-sha256sum: 7e21b7be5d2ce83642873966af9f729a776b5d5a443d00dc9e39103fc3d5ff1b
+* `sha256sum`: 7e21b7be5d2ce83642873966af9f729a776b5d5a443d00dc9e39103fc3d5ff1b
 
 
 [Table of Contents](#table-of-contents) - [Wiki](Home)
