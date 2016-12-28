@@ -1,4 +1,4 @@
-## Part 2 of BoostSRL Basics
+## BoostSRL Basics Part 2: "File Structure"
 
 by: Tushar Khot, Alexander L. Hayes
 
