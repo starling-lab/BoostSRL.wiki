@@ -2,7 +2,7 @@
 
 by: Alexander L. Hayes, Sriraam Natarajan
 
-<-- Previous Page | [BoostSRL Wiki](Home) | ["File Structure" -->](File-Structure)
+<< Previous Page | [BoostSRL Wiki](Home) | ["File Structure" >>](File-Structure)
 
 ---
 
@@ -281,7 +281,7 @@ _Technically_ we're querying a model for an answer here, but we'll call it the t
 
 ---
 
-Previous Page | [BoostSRL Wiki](Home) | [Next Page: "File Structure"](File-Structure)
+<< Previous Page | [BoostSRL Wiki](Home) | ["File Structure" >>](File-Structure)
 
 <!--
 
