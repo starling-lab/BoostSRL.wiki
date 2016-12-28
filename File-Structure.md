@@ -6,25 +6,37 @@ by: Tushar Khot, Alexander L. Hayes
 
 ---
 
-A folder "train" that contains
+### Table of Contents:
 
+1. [Basic File Structure](#basic-file-structure)
+2. [Advanced File Structure](#advanced-file-structure)
 
-train_bk.txt : Background Knowledge.
+---
 
-train_facts.txt : Facts
+### Basic
 
-train_pos.txt : Positive examples
+Files that **BoostSRL** operates on are stored in a folder with three things:
 
-train_neg.txt : Negative examples
+1. `background.txt` : Modes
+2. `train/` folder :
+  * `train_bk.txt` : Pointer to the background file.
+  * `train_facts.txt` : Facts
+  * `train_pos.txt` : Positive examples
+  * `train_neg.txt` : Negative examples
+3. `test/` folder :
+  * `test_bk.txt` : Pointer to the background file.
+  * `test_facts.txt` : Facts
+  * `test_pos.txt` : Positive examples
+  * `test_neg.txt` : Negative examples
 
-------------------
+[Table of Contents](#table-of-contents) | [Wiki](Home)
 
-A folder "test" that contains:
+---
 
-test_bk.txt : Background Knowledge.
+### Advanced
 
-test_facts.txt : Facts
+[Table of Contents](#table-of-contents) | [Wiki](Home)
 
-test_pos.txt : Positive examples
+---
 
-test_neg.txt : Negative examples
+[Previous Page: "Getting Started"](Getting-Started) - [Wiki](Home) - [Next Page: "Basic Usage Parameters"](Basic-Usage-Parameters)
