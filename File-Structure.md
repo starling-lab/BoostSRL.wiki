@@ -1,6 +1,6 @@
 ## BoostSRL Basics Part 2: "File Structure"
 
-by: Tushar Khot, Alexander L. Hayes
+by: Alexander L. Hayes, Kaushik Roy
 
 [<< "Getting Started"](Getting-Started) | [BoostSRL Wiki](Home) | ["Basic Usage Parameters" >>](Basic-Usage-Parameters)
 
