@@ -43,9 +43,22 @@ By: Tushar Khot, Sriraam Natarajan
 
 ### Sample Calls:
 
+*See if you can follow along with what each of these are doing:*
+
+From the [Getting Started](Getting-Started) tutorial:
+
 * `java -jar BoostSRL.jar -l -combine -train train/ -target father -trees 10`
+
 * `java -jar BoostSRL.jar -i -model train/models -test test/ -target father -trees 10`
+
+From the [Boston Housing Dataset](Boston-Housing-Dataset) (notice the different classpath):
+
 * `java -cp BoostSRL.jar edu.wisc.cs.will.Boosting.Regression.RunBoostedRegressionTrees -reg -l -train train/ -target medv -trees 20`
+
+From the [CiteSeer Dataset](CiteSeer-Dataset):
+
 * `java -jar BoostSRL.jar -l -train train/ -target infield_fauthor,infield_ftitle,infield_fvenue -trees 5`
+
+---
 
 [Previous Page: "File Structure"](File-Structure) | [Wiki](Home) | [Next Page: "Advanced Usage Parameters"](Advanced-Usage-Parameters)
