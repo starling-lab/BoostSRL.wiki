@@ -25,8 +25,9 @@ Target: `cancer`
 
 The facts contain information on two labels: `friends`, `smokes`.
 
-`train_facts`:
-```text
+* train_facts :
+
+  ```text
 friends(Alice, Bob).
 friends(Alice, Fred).
 friends(Chuck, Bob).
@@ -42,21 +43,23 @@ friends(Bob, Earl).
 smokes(Alice).
 smokes(Chuck).
 smokes(Bob).
-```
+   ```
 
-`train_pos`:
-```text
+* train_pos :
+
+  ```text
 cancer(Alice).
 cancer(Bob).
 cancer(Chuck).
 cancer(Fred).
-```
+  ```
 
-`train_neg`:
-```text
+* train_neg :
+
+  ```text
 cancer(Dan).
 cancer(Earl).
-```
+  ```
 
 [Table of Contents](#table-of-contents) - [BoostSRL Wiki](Home)
 
