@@ -1,4 +1,4 @@
-## Dataset 2: Cora
+## Dataset 2: "Cora"
 
 **All Datasets:** [boost-starai/BoostSRL-Datasets](https://github.com/boost-starai/BoostSRL-Datasets)
 
