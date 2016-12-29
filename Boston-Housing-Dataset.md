@@ -4,7 +4,7 @@
 
 by: Navdeep Kaur, Alexander L. Hayes
 
-[Previous Page](Toy-Cancer-Dataset) - [Wiki](Home) - Next Page
+[<< "Toy Cancer"](Toy-Cancer-Dataset) - [BoostSRL Wiki](Home) - Next Page >>
 
 ---
 
@@ -103,3 +103,5 @@ mode: medv(+id).
 [Table of Contents](#table-of-contents) - [Wiki](Home)
 
 ---
+
+[<< "Toy Cancer"](Toy-Cancer-Dataset) - [BoostSRL Wiki](Home) - Next Page >>
