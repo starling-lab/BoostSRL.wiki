@@ -4,7 +4,7 @@
 
 by: Nandini Ramanan, Alexander L. Hayes
 
-[Previous Page](UW-CSE-Dataset) - [Wiki](Home) - [Next Page](WebKB-Dataset)
+[<< "UW-CSE"](UW-CSE-Dataset) | [Wiki](Home) | ["WebKB" >>](WebKB-Dataset)
 
 ---
 
@@ -122,3 +122,5 @@ mode: token(-token, +pos, +bib).
 [Table of Contents](#table-of-contents) - [Wiki](Home)
 
 ---
+
+[<< "UW-CSE"](UW-CSE-Dataset) | [Wiki](Home) | ["WebKB" >>](WebKB-Dataset)
