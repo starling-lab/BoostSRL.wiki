@@ -123,4 +123,4 @@ mode: token(-token, +pos, +bib).
 
 ---
 
-[<< "UW-CSE"](UW-CSE-Dataset) | [Wiki](Home) | ["WebKB" >>](WebKB-Dataset)
+[<< "UW-CSE"](UW-CSE-Dataset) | [BoostSRL Wiki](Home) | ["WebKB" >>](WebKB-Dataset)
