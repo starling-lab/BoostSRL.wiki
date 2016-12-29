@@ -45,6 +45,8 @@ This is okay if `train_bk.txt` and `test_bk.txt` both point correctly with: `imp
 
 After training/testing, more files and folders will appear. This advanced guide explains what each of them are, including the contents of the `models`, `dotFiles`, `bRDNs`, and `WILLtheories` directories.
 
+Not all of these will necessarily appear, for example: the `CombinedTrees(target).dot` only appears when the `-combine` flag is set.
+
 ```text
 1 :Data/
 2 :├── background.txt
