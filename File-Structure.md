@@ -45,6 +45,42 @@ This is okay if `train_bk.txt` and `test_bk.txt` both point correctly with: `imp
 
 After training/testing, more files and folders will appear. This advanced guide explains what each of them are, including the contents of the `models`, `dotFiles`, `bRDNs`, and `WILLtheories` directories.
 
+```text
+(Target)/
+├── background.txt
+├── BoostSRL.jar
+├── test
+│   ├── test_bk.txt
+│   ├── test_facts.txt
+│   ├── test_neg.txt
+│   └── test_pos.txt
+└── train
+    ├── models
+    │   ├── bRDNs
+    │   │   ├── dotFiles
+    │   │   │   ├── CombinedTrees(target).dot
+    │   │   │   ├── WILLTreeFor_(target)0.dot
+    │   │   │   ├── ...
+    │   │   │   └── WILLTreeFor_(target)9.dot
+    │   │   ├── (target).model
+    │   │   ├── old_(target).model
+    │   │   └── Trees
+    │   │       ├── CombinedTreesTreeFile(target).tree
+    │   │       ├── (target)Tree0.tree
+    │   │       ├── ...
+    │   │       └── (target)Tree9.tree
+    │   └── WILLtheories
+    │       ├── (target)_learnedWILLregressionTrees.txt
+    │       └── old_(target)_learnedWILLregressionTrees.txt
+    ├── schema.db
+    ├── train_bk.txt
+    ├── train_facts.txt
+    ├── train_gleaner.txt
+    ├── train_learn_dribble.txt
+    ├── train_neg.txt
+    └── train_pos.txt
+```
+
 [Table of Contents](#table-of-contents) | [BoostSRL Wiki](Home)
 
 ---
