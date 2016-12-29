@@ -2,92 +2,71 @@
 
 by: Mayukh Das, Devendra Dhami
 
-Previous Page - [Wiki](Home) - Next Page
+Previous Page - [BoostSRL Wiki](Home) - Next Page
 
 ---
 
 ### Table of Contents:
 
-1. [Background](#background)
-2. [Advice](#advice)
-3. [Parameters](#kbpll-parameters)
+1. [Introduction](#introduction)
+2. [Parameters](#parameters)
+3. [Limitations](#limitations)
+4. [Dependencies](#dependencies)
+5. [References](#references)
 
 ---
 
-### Background
+### Introduction
 
-**Knowledge-based Probabilistic Logic Learning (KBPLL)** learns a model using training data and expert advice, extending Relational Functional Gradient Boosting (RFGB).
+***Notice: v1.0 of BoostSRL.jar does not include Approximate Counting, but it is available in the source.***
 
-Knowledge and advice are interchangeable in this context, and both are specified by label preferences. **Label preferences** are a set that are more _preferred_ (and therefore more likely) than another set. A conjunction of literals in logic specifies a set of examples to which the label preferences should apply.
+**MLN-Boost** [(Khot et al. 2011)](#references) requires counting over satisfied groundings of First-Order Logic formulas (could be partially grounded) given the facts/evidence (ground atoms that are true in the world). This counting operation may occur multiple times both for computing probabilities while learning and during inference.
 
-For example:
+The vanilla implementation of the software performs this counting in a brute force manner via combinatorial search which is *#P-complete*. Hence, scaling to large evidence is a significant concern. [(Das et. al. 2016)](#references) proposed an approach (FACT algorithm) to compute these counts in an approximate fashion via graph databases in order to elevate efficiency without sacrificing performance. **Approximate Counting** has been integrated into the software for scalability to large datasets.
 
-  * For the clause:
-
-  `Patient(x) && BloodPressure(x, HIGH) && Cholesterol(x, HIGH)`
-
-  * The preferred label is:
-
-  `{Heart Attack}`
-
-  * The non-preferred label is:
-
-  `{Stroke, Cancer}`
-
-This advice says that patients with high blood pressure and high cholesterol are more likely to have a heart attack and less likely to have cancer or a stroke.
-
-The key notion behind RFGB is to calculate the current error (gradient) in the model for every example and fit a tree to that error. By adding that tree to the current model, the algorithm is pushed toward correcting its error. In order to incorporate expert knowledge, we introduce an advice gradient that pushes preferred labels toward 1 and non-preferred labels toward 0.
-
-[Table of Contents](#table-of-contents) - [Wiki](Home)
+[Table of Contents](#table-of-contents) - [BoostSRL Wiki](Home)
 
 ---
 
-### Advice
+### Parameters
 
-Advice preferences are specified in a single file, and each piece of advice is specified in three lines.
+Approximate counting can be enabled for MLN-Boost by adding a flag to the command-line arguments. There are several other minor additional points that one needs to be aware of while running MLN-Boost with approximate counting.
 
-1. The first line contains the preferred label(s), preferred label(s), preferred label(s)
-2. The second line contains the non-preferred label(s), non-preferred label(s)
-3. The final line contains the path to the file that specifies advice clauses. These clauses define the examples where the advice should apply.
+* `-approxCount`
+* `-mln`
 
-The advice file could contain multiple pieces of advice, each read in three line chunks.
+*Example:*
 
-Example:
+* `java -jar BoostSRL.jar -l -train train/ -target (target) -trees 10 -mln -approxCount`
 
-```text
-heartattack
-stroke,cancer
-C:\path\to\advice\file.txt
-```
-
-In the binary case, `heartattack` and `!heartattack` can be used as the preferred/non-preferred labels.
-
-The file defining the clauses must use the following format:
-
-```text
-4.0 target(Arg1,...,ArgN) :- predicate1(...) ^ predicate2(...) ^ ... predicateN(...).
--4.0 target(Arg1,...,ArgN) :- !.
-```
-
-The file must define a clause for every possible example.
-1. Clauses lead by a positive value (use 4.0) define examples where the advice will apply.
-2. Clauses lead by a negative value (use -4.0) define examples where the advice will _not_ apply.
-3. The cut (!) is used in the last clause to define all possible examples not covered by the previous clause.
-
-Advice is compiled into a single value for every example. This is written to the "gradients_target.adv_grad" file in the training directory. It is useful to check this file to ensure that there are non-zero values.
-
-[Table of Contents](#table-of-contents) - [Wiki](Home)
+[Table of Contents](#table-of-contents) - [BoostSRL Wiki](Home)
 
 ---
 
-### KBPLL Parameters
+### Limitations
 
-Two key parameters: `-adviceFile` and `-adviceWt`
+There are certain limitations to using the approximate counting module (as discussed in the original paper).
 
-1. `-adviceFile` should be set as the path to the file that contains the advice. Specifying a value for this parameter should ensure that KBPLL runs correctly.
+* **Arity**: Presently, the approximation module supports only unary and binary predicates. If that data has predicates of arity greater than two we advise against using approximate counting.
+* **Delta-size vs. Performance**: MLN-Boost works well with approximate counting for data sets of reasonable to large size (> 100 facts). For small datasets it will run without errors but the efficiency gain may not be significant and performance may be worse than the original.
 
-2. `-adviceWt` controls the trade-off between the gradient with respect to the training data and the gradient with respect to the advice. 0.5 is the default value, but this parameters only needs to be specified if you want to change it.
-
-[Table of Contents](#table-of-contents) - [Wiki](Home)
+[Table of Contents](#table-of-contents) - [BoostSRL Wiki](Home)
 
 ---
+
+### Dependencies:
+
+[Table of Contents](#table-of-contents) - [BoostSRL Wiki](Home)
+
+---
+
+### References
+
+1. Khot, T.; Natarajan, S.; Kersting, K.; and Shavlik, J. 2011. Learning markov logic networks via functional gradient boosting. In ICDM.
+2. Das, M.; Wu, Y.; Khot, T.; Kersting, K.; and Natarajan, S. 2016. Scaling Lifted Probabilistic Inference and Learning Via Graph Databases. In SIAM International Conference on Data Mining (SDM).
+
+[Table of Contents](#table-of-contents) - [BoostSRL Wiki](Home)
+
+---
+
+Previous Page - [BoostSRL Wiki](Home) - Next Page
