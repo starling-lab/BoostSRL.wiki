@@ -49,7 +49,7 @@ Download: [IMDB.zip](https://github.com/boost-starai/BoostSRL-Datasets/blob/mast
   
   `unzip IMDB.zip`
 
-2. If you're using a jar file, move it into the CiteSeer directory:
+2. If you're using a jar file, move it into the IMDB directory:
   
   `mv (jar file) IMDB/`
 
