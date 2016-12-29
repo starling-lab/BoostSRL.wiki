@@ -22,7 +22,7 @@ The modes of our system follow the [Aleph modes definitions](http://www.cs.ox.ac
 
 The modes supported by our system are `+`, `-`, and `#` (following the definitions of Aleph). Variables are associated with one (or more) of them.
 
-Consider the famous 'trains' testbed of Michalski:
+Consider the famous 'trains' [testbed of Michalski](http://slidewiki.org/deck/1232_michalski-s-train-problem#tree-0-deck-1232-1-view):
 
 ```text
 mode: eastbound(+train).
