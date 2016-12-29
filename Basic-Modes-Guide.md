@@ -72,7 +72,7 @@ Finally, if one observes closely, `has_car(X,Y) -> eastbound(X)` is not informat
 
 Here are basic modes for some of the small datasets, the *full* modes can be found on their associated page.
 
-1. [Toy Cancer Dataset](Toy-Cancer-Dataset)
+1. [Toy Cancer Dataset](Toy-Cancer-Dataset#modes)
 
   ```text
 useStdLogicVariables: true.
