@@ -50,8 +50,11 @@ After training/testing, more files and folders will appear. This advanced guide 
 ├── background.txt
 ├── BoostSRL.jar
 ├── test
+│   ├── query_(target).db
+│   ├── results_(target).db
 │   ├── test_bk.txt
 │   ├── test_facts.txt
+│   ├── test_infer_dribble.txt
 │   ├── test_neg.txt
 │   └── test_pos.txt
 └── train
@@ -59,11 +62,14 @@ After training/testing, more files and folders will appear. This advanced guide 
     │   ├── bRDNs
     │   │   ├── dotFiles
     │   │   │   ├── CombinedTrees(target).dot
+    │   │   │   ├── rdn.dot
     │   │   │   ├── WILLTreeFor_(target)0.dot
     │   │   │   ├── ...
     │   │   │   └── WILLTreeFor_(target)9.dot
     │   │   ├── (target).model
+    │   │   ├── (target)_testsetStats_pos_neg_Lits1Trees10Skew2.txt
     │   │   ├── old_(target).model
+    │   │   ├── predictions_pos_neg_Lits1Trees10Skew2.csv
     │   │   └── Trees
     │   │       ├── CombinedTreesTreeFile(target).tree
     │   │       ├── (target)Tree0.tree
