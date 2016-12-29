@@ -4,6 +4,133 @@
 
 by: Nandini Ramanan, Alexander L. Hayes
 
-[Previous Page](IMDB-Dataset) - [Wiki](Home) - [Next Page](UW-CSE-Dataset)
+[<< "IMDB"](IMDB-Dataset) | [BoostSRL Wiki](Home) | ["UW-CSE" >>](UW-CSE-Dataset)
 
 ---
+
+### Table of Contents:
+
+1. [Overview](#overview)
+2. [Download](#download)
+3. [Setup](#setup)
+4. [Modes](#modes)
+
+---
+
+### Overview
+
+**Cora** is a dataset based on citations in scientific papers. The original dataset is available on the [Alchemy website](https://alchemy.cs.washington.edu/data/cora/), this version contains the necessary background and train/test folders.
+
+There are four possible targets:
+
+  * `sameauthor`
+  * `samebib`
+  * `sametitle`
+  * `samevenue`
+
+The facts contain information on six labels: `author`, `haswordauthor`, `haswordtitle`, `haswordvenue`, `title`, `venue`.
+
+[Table of Contents](#table-of-contents) - [BoostSRL Wiki](Home)
+
+---
+
+### Download
+
+Download: [Cora.zip](https://github.com/boost-starai/BoostSRL-Datasets/blob/master/Cora/Cora.zip?raw=true) (587 KB)
+
+* `md5sum`: 1ac35f0ae3dc4ac768087e48f0ecde30
+
+* `sha256sum`: 6a8936f1583535968c36581b0c23310b59f28795a4d70a94ad49ca6bd4235be9
+
+[Table of Contents](#table-of-contents) - [BoostSRL Wiki](Home)
+
+---
+
+### Setup
+
+**Linux/Mac:**
+
+1. After downloading, unzip Cora.zip
+  
+  `unzip Cora.zip`
+
+2. If you're using a jar file, move it into the Cora directory:
+  
+  `mv (jar file) Cora/`
+
+3. Learning:
+
+  * `java -jar BoostSRL.jar -l -train train/ -target sameauthor -trees 10`
+
+4. Inference:
+  
+  * `java -jar BoostSRL.jar -i -test test/ -models train/models/ -target sameauthor -trees 10`
+
+**Windows:**
+
+(Coming soon)
+
+[Table of Contents](#table-of-contents) - [BoostSRL Wiki](Home)
+
+---
+
+### Modes
+
+```text
+usePrologVariables: false.
+setParam: maxTreeDepth=3.
+setParam: nodeSize=2.
+setParam: numOfClauses=4.
+setParam: numOfCycles=4.
+setParam: minLCTrees=5;
+setParam: incrLCTrees=5;
+setParam: loadAllBasicModes=false.
+setParam: loadAllLibraries=false.
+queryPred: samebib/2.
+queryPred: sametitle/2.
+queryPred: samevenue/2.
+queryPred: sameauthor/2.
+mode: author(+paper, -auth).
+mode: haswordauthor(+auth, -word).
+mode: haswordtitle(+title, -word).
+mode: haswordvenue(+venue, -word).
+mode: title(+paper, -title).
+mode: venue(+paper, -venue).
+mode: author(-paper, +auth).
+mode: haswordauthor(-auth, +word).
+mode: haswordtitle(-title, +word).
+mode: haswordvenue(-venue, +word).
+mode: title(-paper, +title).
+mode: venue(-paper, +venue).
+mode: samebib(+paper, +paper).
+mode: sametitle(+title, +title).
+mode: samevenue(+venue, +venue).
+mode: sameauthor(+auth, +auth).
+mode: recursive_samebib(+paper, `paper).
+mode: recursive_sametitle(+title, `title).
+mode: recursive_samevenue(+venue, `venue).
+mode: recursive_sameauthor(+auth, `auth).
+mode: recursive_samebib(`paper, +paper).
+mode: recursive_sametitle(`title, +title).
+mode: recursive_samevenue(`venue, +venue).
+mode: recursive_sameauthor(`auth, +auth).
+mode: samebib(+paper, -paper).
+mode: sametitle(+title, -title).
+mode: samevenue(+venue, -venue).
+mode: sameauthor(+auth, -auth).
+mode: samebib(-paper, +paper).
+mode: sametitle(-title, +title).
+mode: samevenue(-venue, +venue).
+mode: sameauthor(-auth, +auth).
+usePrologVariables: true.
+okIfUnknown: recursive_sametitle/2.
+okIfUnknown: recursive_samebib/2.
+okIfUnknown: recursive_samevenue/2.
+okIfUnknown: recursive_sameauthor/2.
+```
+
+[Table of Contents](#table-of-contents) - [BoostSRL Wiki](Home)
+
+---
+
+[<< "IMDB"](IMDB-Dataset) | [BoostSRL Wiki](Home) | ["UW-CSE" >>](UW-CSE-Dataset)
