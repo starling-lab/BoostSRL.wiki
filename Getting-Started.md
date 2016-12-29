@@ -19,7 +19,7 @@ by: Alexander L. Hayes, Sriraam Natarajan
 ### Background
 
 _Prerequisites:_
-  1. some programming experience is recommended
+  1. programming experience is strongly recommended
   2. basic shell experience (moving between folders, viewing files)
   3. an Apple/Linux machine (Windows coming soon)
 
