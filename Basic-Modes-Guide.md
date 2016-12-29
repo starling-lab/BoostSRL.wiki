@@ -6,6 +6,14 @@ by: Sriraam Natarajan
 
 ---
 
+### Table of Contents:
+
+1. [Overview](#overview)
+2. [By Definition](#by-definition)
+3. [By Example](#by-example)
+
+---
+
 ### Overview
 
 [**Contact us**](http://www.indiana.edu/~iustarai/people.html) if your particular mode file does not work.
@@ -16,9 +24,11 @@ The modes of our system follow the [Aleph modes definitions](http://www.cs.ox.ac
 
 `mode: predicateName(ModeTypeArg1,...).`
 
+[Table of Contents](#table-of-contents) - [BoostSRL Wiki](Home)
+
 ---
 
-### By Example
+### By Definition
 
 The modes supported by our system are `+`, `-`, and `#` (following the definitions of Aleph). Variables are associated with one (or more) of them.
 
@@ -53,6 +63,44 @@ Finally, if one observes closely, `has_car(X,Y) -> eastbound(X)` is not informat
   `bridger: has_car/2.`
 
   *The number after the* `/` *sign indicates the number of parameters of that predicate.*
+
+[Table of Contents](#table-of-contents) - [BoostSRL Wiki](Home)
+
+---
+
+### By Example
+
+Here are basic modes for some of the small datasets, the *full* modes can be found on their associated page.
+
+1. [Toy Cancer Dataset](Toy-Cancer-Dataset)
+
+  ```text
+useStdLogicVariables: true.
+setParam: treeDepth=4.
+setParam: nodeSize=2.
+setParam: numOfClauses=8.
+mode: friends(+Person, -Person).
+mode: friends(-Person, +Person).
+mode: smokes(+Person).
+mode: cancer(+Person).
+bridger: friends/2.
+  ```
+
+2. Father Dataset (from the ["Getting Started"](Getting-Started) guide)
+
+  ```text
+//Parameters
+setParam: maxTreeDepth=3.
+setParam: nodeSize=1.
+setParam: numOfClauses=8.
+//Modes
+mode: male(+name).
+mode: childof(+name,+name).
+mode: siblingof(+name,-name).
+mode: father(+name,+name).
+  ```
+
+[Table of Contents](#table-of-contents) - [BoostSRL Wiki](Home)
 
 ---
 
