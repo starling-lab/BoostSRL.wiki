@@ -92,7 +92,7 @@ Not all of these will necessarily appear, for example: the `CombinedTrees(target
 <!-- Alexander here, the numbers in this list are assigned automatically, so as long as they're in the same order as above things can be added or removed easily -->
 
 1. `Data/`: Directory that contains the data we train/test on.
-2. `background.txt`: [modes file](Basic-Modes-Guide)
+2. `background.txt`: [modes file](Basic-Modes-Guide) used to guide the search space.
 3. `BoostSRL.jar`: If you're using a jar file, you'll usually keep it at the root of the data directory.
 4. `test/`: Directory containing testing data.
 5. `query_(target).db`: 
