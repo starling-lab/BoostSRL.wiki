@@ -28,7 +28,7 @@ Shuo Yang, Tushar Khot, Kristian Kersting, Gautam Kunapuli, Kris Hauser and Srir
 
 CSSRL allows you to incorporate the domain knowledge on different weights of positive samples and negative samples by explicit tuning the trade-off between false positive rate and false negative rate. All you need to do is set the parameters alpha and beta which should be set positive values if harsher penalty is needed for the corresponding class, negative values if more tolerance is needed for the corresponding class and zero if there is no special requirements on that class.  
 
-1. -softm should be set to activate the SRFGB learning.
+1. -softm should be set to activate the CSSRL learning.
 
 2. -alpha should be set to assign the weight on false negative examples.
 
