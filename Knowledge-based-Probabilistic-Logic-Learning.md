@@ -90,4 +90,11 @@ Two key parameters: `-adviceFile` and `-adviceWt`
 
 [Table of Contents](#table-of-contents) - [Wiki](Home)
 
+### References
+
+1. Odom, P.;Khot, T.; Porter, R.; and Natarajan, S. 2015. Knowledge-based Probabilistic Logic Learning. In AAAI.
+2. Odom, P.;Bangera, V.; Khot, T.; Page, D.; and Natarajan, S. 2015. Extracting Adverse Drug Events from Text using Human Advice. In AIME.
+
+[Table of Contents](#table-of-contents) - [Wiki](Home)
+
 ---
