@@ -42,3 +42,24 @@ yearsInProgram(personid,yearid)|NoBF
 hasPosition(personid,ositiontype)|NoBF
 
 B_taughtBy(courseid,personid)|NoTwin|NoBB
+
+As can be seen from the above examples, some flags can be set in schema file after vertical bars (|) for each relation. For more information on importance of these flags, please refer to [1]. This code supports the following flags:
+
+NoTwin: This code allows an inverse relation for every relation present in schema file, which is represented by putting an underscore (_) character in front relation. For e.g. inverse of courseLevel(coursid,levelid) will be represented as _courseLevel(levelid, courseid) such that courseLevel and _courseLevel are two distinct relations. Setting NoTwin disallows the inverse of a relation to be present in random walks.
+
+NoBB: Setting this flags will restrict an inverse relation to immediately follow itself in random walk.
+
+NoFF: Setting this flag will restrict an ‘non-inverse’ relation to immediately follow itself in random walk.
+
+NoFB: Setting this flag will restrict an inverse relation to immediately follow its ‘non-inverse’ counterpart in random walk.
+
+NoBF: Setting this flag will restrict an ‘non-inverse’ relation to immediately follow its inverse counterpart in random walk.
+
+Caution: these flags are case sensitive. So set them carefully.
+
+**Output File**:
+
+The output will be stored in ‘RWRPredicates.txt’ file in the same folder as input file.
+
+**References**:
+1.	Ni Lao and William W. Cohen, “Relational Retrieval Using a Combination of Path-Constrained Random Walks”, ECML 2011.
