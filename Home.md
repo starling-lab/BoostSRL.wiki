@@ -20,6 +20,7 @@ Sriraam Natarajan, Tushar Khot, Kristian Kersting and Jude Shavlik, Boosted Stat
   5. [Learning with Advice](wiki/Knowledge-based-Probabilistic-Logic-Learning)
   6. [Approximate Counting](wiki/Approximate Counting)
   7. One-class Classification (coming soon)
+  8. [Discretization of Continuous attributes](wiki/Discretization-of-continous-valued-attributes)
 
 **Datasets**
   1. [IMDB](wiki/IMDB-Dataset)
