@@ -1,4 +1,5 @@
 **Introduction**
+
 Schema of relational data can often be represented as a lifted graph where the nodes of the graph represent entity types and edges of the graph represent relations existing between two entities that it is connecting. A random walk on such graph may result in exploration of some interesting structure present in the relational schema. For e.g. the following random walk can be interpreted as a person taught a course that has a courseLevel of levelid:
 
 A Random walk of the form personid -> taught -> courseid -> courseLevel -> levelid can be converted to a clause as follows:
