@@ -16,7 +16,7 @@ Sriraam Natarajan, Tushar Khot, Kristian Kersting and Jude Shavlik, Boosted Stat
   1. [Default (RDN-Boost)](wiki/RDN-Boost)
   2. [MLN-Boost](wiki/MLN-Boost)
   3. [Regression](wiki/Regression)
-  4. [Cost-sensitive SRL](wiki/Cost-sensitive SRL)
+  4. [Cost-sensitive SRL](wiki/Cost-sensitive-SRL)
   5. [Learning with Advice](wiki/Knowledge-based-Probabilistic-Logic-Learning)
   6. [Approximate Counting](wiki/Approximate Counting)
   7. One-class Classification (coming soon)
