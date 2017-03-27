@@ -15,9 +15,9 @@
   1. [Default (RDN-Boost)](RDN-Boost)
   2. [MLN-Boost](MLN-Boost)
   3. [Regression](Regression)
-  4. [Cost-sensitive SRL](Cost-sensitive SRL)
+  4. [Cost-sensitive SRL](Cost-sensitive-SRL)
   5. [Learning with Advice](Knowledge-based-Probabilistic-Logic-Learning)
-  6. [Approximate Counting](Approximate Counting)
+  6. [Approximate Counting](Approximate-Counting)
   7. One-class Classification (coming soon)
 
 **Datasets**
