@@ -63,7 +63,7 @@ Download: [UW-CSE.zip](https://github.com/boost-starai/BoostSRL-Datasets/blob/ma
 
 4. Inference:
   
-  * `java -jar BoostSRL.jar -i -test test/ -models train/models/ -target advisedby -trees 10`
+  * `java -jar BoostSRL.jar -i -test test/ -model train/models/ -target advisedby -trees 10`
 
 **Windows:**
 
