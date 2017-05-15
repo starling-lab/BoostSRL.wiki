@@ -28,3 +28,7 @@
   5. [WebKB](WebKB-Dataset)
   6. [Toy Cancer](Toy-Cancer-Dataset)
   7. [Boston Housing](Boston-Housing-Dataset)
+
+**Simulators**
+  1. Driving Simulator
+  2. Blackjack
