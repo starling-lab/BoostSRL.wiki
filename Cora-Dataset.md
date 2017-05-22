@@ -36,11 +36,11 @@ The facts contain information on six labels: `author`, `haswordauthor`, `hasword
 
 ### Download
 
-Download: [Cora.zip](https://github.com/boost-starai/BoostSRL-Datasets/blob/master/Cora/Cora.zip?raw=true) (587 KB)
+Download: [Cora.zip](https://github.com/boost-starai/BoostSRL-Misc/blob/master/Datasets/Cora/Cora.zip?raw=true) (489 KB)
 
-* `md5sum`: 1ac35f0ae3dc4ac768087e48f0ecde30
+* `md5sum`: 905ad622d003da817c00f9835f36dc2f
 
-* `sha256sum`: 6a8936f1583535968c36581b0c23310b59f28795a4d70a94ad49ca6bd4235be9
+* `sha256sum`: 0a8b1f138d6827344c840bc3e3cccbe1eb40f2c102f929a05f4bc8f96ebbdae7
 
 [Table of Contents](#table-of-contents) - [BoostSRL Wiki](Home)
 
