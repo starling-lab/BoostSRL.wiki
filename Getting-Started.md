@@ -27,7 +27,7 @@ At its core, this is a brief "Inductive Logic Programming" (ILP) tutorial. Howev
 
 Like many things in computer science, usually the best way to learn something is by doing it.
 
-[Download the data](https://github.com/boost-starai/BoostSRL-TutorialFiles/blob/master/zip-files/Father.zip?raw=true) and a copy of the [jar file](https://github.com/boost-starai/BoostSRL-VersionHistory/blob/master/Version1.0/v1-0.jar?raw=true) and follow along!
+[Download the data](https://github.com/boost-starai/BoostSRL-Misc/blob/master/Datasets/Toy-Father/Toy-Father.zip?raw=true) and a copy of the [jar file](https://github.com/boost-starai/BoostSRL-Misc/blob/master/VersionHistory/Version1.0/v1-0.jar?raw=true) and follow along!
 
 1. `unzip Father.zip`
 2. `mv v1.0.jar Father/BoostSRL.jar`
@@ -87,7 +87,7 @@ A few things to consider during the transition:
 
 The target we want to learn is _father(x,y)_. To learn this rule, the algorithm learns a decision tree that most effectively splits the positive and negative examples. This example is fairly small, and hence a few trees should suffice. However, for more complex problems we need more trees to learn a robust model. In most of our experiments, we use at least 20 trees. 
 
-> _Positive Examples_ [View](https://github.com/boost-starai/BoostSRL-TutorialFiles/blob/master/Father/train/train_pos.txt)
+> _Positive Examples_
   
   ```text
   father(harrypotter,jamespotter).
@@ -97,7 +97,7 @@ The target we want to learn is _father(x,y)_. To learn this rule, the algorithm 
   ...
   ```
 
-> _Negative Examples_ [View](https://github.com/boost-starai/BoostSRL-TutorialFiles/blob/master/Father/train/train_neg.txt)
+> _Negative Examples_
   
   ```text
   father(harrypotter,mollyweasley).
@@ -114,7 +114,7 @@ The target we want to learn is _father(x,y)_. To learn this rule, the algorithm 
   ...
   ```
 
-> _Facts_ [View](https://github.com/boost-starai/BoostSRL-TutorialFiles/blob/master/Father/train/train_facts.txt)
+> _Facts_
   
   ```text
   male(jamespotter).
@@ -156,7 +156,7 @@ The target we want to learn is _father(x,y)_. To learn this rule, the algorithm 
 
 There's one more piece we need: the _background_.
 
-> _background_ [View](https://github.com/boost-starai/BoostSRL-TutorialFiles/blob/master/Father/background.txt)
+> _background_
 
   ```text
   // Parameters
@@ -178,7 +178,7 @@ First it finds parentOf(A,B):
 
 _"fathers are parents"_
 
-![first learned tree, showing that fathers are probably parents](https://github.com/boost-starai/BoostSRL-TutorialFiles/blob/master/images/WILLTreeFor_fatherOf0.png "first learned tree, showing that fathers are probably parents")
+![first learned tree, showing that fathers are probably parents](https://github.com/boost-starai/BoostSRL-Misc/blob/master/Images/WILLTreeFor_fatherOf0.png "first learned tree, showing that fathers are probably parents")
 
 Next, if the person is male, they are also more likely to be a father:
 
