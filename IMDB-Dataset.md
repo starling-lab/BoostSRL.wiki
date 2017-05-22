@@ -31,11 +31,11 @@ Target:
 
 ### Download
 
-Download: [IMDB.zip](https://github.com/boost-starai/BoostSRL-Datasets/blob/master/IMDB/IMDB.zip?raw=true) (29.6 KB)
+Download: [IMDB.zip](https://github.com/boost-starai/BoostSRL-Misc/blob/master/Datasets/IMDB/IMDB.zip?raw=true) (29.6 KB)
 
-* `md5sum`: 62f2b9936664fde55b6eb2ac05f87619
+* `md5sum`: 70f85ae348531b3103008d4e6acfa379
 
-* `sha256sum`: 7b42fd0f563236735885ae474dc19791c456af12989fc0667f598d25f0dba57a
+* `sha256sum`: fe636348146f9f0ef0c2a081515abf543e3db9bdab1b441575955095c41e4c4f
 
 [Table of Contents](#table-of-contents) - [BoostSRL Wiki](Home)
 
