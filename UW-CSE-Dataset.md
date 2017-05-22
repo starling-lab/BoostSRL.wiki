@@ -35,11 +35,11 @@ The facts contain information on fourteen labels: `courselevel`, `hasposition`, 
 
 ### Download
 
-Download: [UW-CSE.zip](https://github.com/boost-starai/BoostSRL-Datasets/blob/master/UW-CSE/UW-CSE.zip?raw=true) (587 KB)
+Download: [UW-CSE.zip](https://github.com/boost-starai/BoostSRL-Misc/blob/master/Datasets/UW-CSE/UW-CSE.zip?raw=true) (257 KB)
 
-* `md5sum`: 8640a4dbe2027d3700a482de46d18dcb
+* `md5sum`: 5e8217ebdb835ff8b6ff94eb3880d96b
 
-* `sha256sum`: 0c471ced02625d8bb19af0b1e71838b8e049ee27380b91044311614f8acdbddd
+* `sha256sum`: f16be492805bdac95cded02a3a3e590c29a68145f5ea59eb4180c300fb23b7e2
 
 [Table of Contents](#table-of-contents) - [BoostSRL Wiki](Home)
 
