@@ -33,11 +33,11 @@ The facts contain information on five labels: `courseprof`, `courseta`, `project
 
 ### Download
 
-Download: [WebKB.zip](https://github.com/boost-starai/BoostSRL-Datasets/blob/master/WebKB/WebKB.zip?raw=true) (49 KB)
+Download: [WebKB.zip](https://github.com/boost-starai/BoostSRL-Misc/blob/master/Datasets/WebKB/WebKB.zip?raw=true) (41.1 KB)
 
-* `md5sum`: c8cb0c825a1fddc80f3a15ce38234efa
+* `md5sum`: 977e62fca51bfa7fe9c27bdf8af5d478
 
-* `sha256sum`: 9ad7417e50d61b96adafbafd2f3620c2553fd87ffc7143edfdd0a27575cb8764
+* `sha256sum`: 7b36e85cc99483a98c68fc868ba9890398339eaca20b48b80e4b56d16ddc1522
 
 [Table of Contents](#table-of-contents) - [BoostSRL Wiki](Home)
 
