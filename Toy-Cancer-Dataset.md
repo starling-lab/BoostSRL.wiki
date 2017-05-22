@@ -67,7 +67,7 @@ cancer(Earl).
 
 ### Download
 
-Download: [Toy-Cancer.zip](https://github.com/boost-starai/BoostSRL-Datasets/blob/master/Toy-Cancer/Toy-Cancer.zip?raw=true) (2.8 KB)
+Download: [Toy-Cancer.zip](https://github.com/boost-starai/BoostSRL-Misc/blob/master/Datasets/Toy-Cancer/Toy-Cancer.zip?raw=true) (2.83 KB)
 
 * `md5sum`: fa15b64583f9b1abc7fd78b93025792d
 
