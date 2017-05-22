@@ -33,11 +33,11 @@ Three targets are considered:
 
 ### Download
 
-Download: [CiteSeer.zip](https://github.com/boost-starai/BoostSRL-Datasets/blob/master/CiteSeer/CiteSeer.zip?raw=true) (2.28 MB)
+Download: [CiteSeer.zip](https://github.com/boost-starai/BoostSRL-Misc/blob/master/Datasets/CiteSeer/CiteSeer.zip?raw=true) (1.62 MB)
 
-* `md5sum`: 49ef2996558159ef3432bdb4c215f243
+* `md5sum`: e606e6f3fbe12f62cb5261285b39209c
 
-* `sha256sum`: a1bb92419f7641761e7c4eec1384c90b3386a7d2ea388d7fb2d72a335bb9a218
+* `sha256sum`: f5f6dd960a09d98e80cb2dcb735463dbc7dc5aaf2676f98d938be7df6edd2200
 
 [Table of Contents](#table-of-contents) - [Wiki](Home)
 
