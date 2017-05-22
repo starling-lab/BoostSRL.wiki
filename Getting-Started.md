@@ -184,11 +184,11 @@ Next, if the person is male, they are also more likely to be a father:
 
 _"fathers are male"_
 
-![tenth learned tree, we've built on the error of the previous models, so now we show that fathers are probably male](https://github.com/boost-starai/BoostSRL-TutorialFiles/blob/master/images/WILLTreeFor_fatherOf9.png "tenth learned tree, we've built on the error of the previous models, so now we show that fathers are probably male")
+![tenth learned tree, we've built on the error of the previous models, so now we show that fathers are probably male](https://github.com/boost-starai/BoostSRL-Misc/blob/master/Images/WILLTreeFor_fatherOf9.png "tenth learned tree, we've built on the error of the previous models, so now we show that fathers are probably male")
 
 Each tree builds on the error of the previous tree. By combining the trees the model learned, we can see the decision the model finds most accurate.
 
-![trees one through ten, combined](https://github.com/boost-starai/BoostSRL-TutorialFiles/blob/master/images/CombinedTreesfatherOf.png "trees one through ten, combined")
+![trees one through ten, combined](https://github.com/boost-starai/BoostSRL-Misc/blob/master/Images/CombinedTreesfatherOf.png "trees one through ten, combined")
 
 This tree shows that father(D,E) is most likely to be true when _D_ is the parent of _E_, and _D_ is also male.
 
@@ -214,7 +214,7 @@ _Technically_ we're querying a model for an answer here, but we'll call it the t
 
 2. Outline the facts and "positive examples" to test:
 
-  > _Facts_ [View](https://github.com/boost-starai/BoostSRL-TutorialFiles/blob/master/Father/test/test_facts.txt)
+  > _Facts_
 
   ```text
   male(mrbennet).
@@ -230,7 +230,7 @@ _Technically_ we're querying a model for an answer here, but we'll call it the t
   siblingof(elizabeth,jane).
   ```
 
-  > _Positive Examples_ [View](https://github.com/boost-starai/BoostSRL-TutorialFiles/blob/master/Father/test/test_pos.txt)
+  > _Positive Examples_
 
   In this case, we'll only add the examples we want to test.
 
