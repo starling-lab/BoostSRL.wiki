@@ -90,6 +90,20 @@ Two key parameters: `-adviceFile` and `-adviceWt`
 
 [Table of Contents](#table-of-contents) - [Wiki](Home)
 
+---
+
+### Download
+
+Here is a basic dataset to help with understanding advice and its associated file setup:
+
+Download: [Toy-Advice.zip](https://github.com/boost-starai/BoostSRL-Misc/blob/master/Datasets/Toy-Advice/Toy-Advice.zip?raw=true) (27.5 KB)
+
+* `md5sum`: 98b117bea99daa7150efc320d3d32d7d
+
+* `sha256sum`: 2033526ac3dd5979ecd365504d543fa790b46b0b1165eb48816666635d4d4f75
+
+[Table of Contents](#table-of-contents) - [BoostSRL Wiki](Home)
+
 ### References
 
 1. Odom, P.; Khot, T.; Porter, R.; and Natarajan, S. 2015. Knowledge-based Probabilistic Logic Learning. In AAAI.
