@@ -11,6 +11,8 @@ Previous Page - [Wiki](Home) - Next Page
 1. [Background](#background)
 2. [Advice](#advice)
 3. [Parameters](#kbpll-parameters)
+4. [Download](#download)
+5. [References](#references)
 
 ---
 
@@ -96,13 +98,39 @@ Two key parameters: `-adviceFile` and `-adviceWt`
 
 Here is a basic dataset to help with understanding advice and its associated file setup:
 
+![Basic file structure for the Toy-Advice dataset](https://github.com/boost-starai/BoostSRL-Misc/blob/master/Images/ToyAdviceFileStructure.png "Basic file structure for the Toy-Advice dataset")
+
 Download: [Toy-Advice.zip](https://github.com/boost-starai/BoostSRL-Misc/blob/master/Datasets/Toy-Advice/Toy-Advice.zip?raw=true) (27.5 KB)
 
-* `md5sum`: 98b117bea99daa7150efc320d3d32d7d
+* `md5sum`: 7ad05a6cfa3b9cde55a96669cb94ed15
 
-* `sha256sum`: 2033526ac3dd5979ecd365504d543fa790b46b0b1165eb48816666635d4d4f75
+* `sha256sum`: df60f5399a41ff8ef38f136366a55e4886d0af8705bfce55b761710a1f3848c7
+
+advice.txt:
+```
+ha
+!ha
+adviceFile.txt
+```
+
+adviceFile.txt:
+```
+-4.0 ha(A) :- chol(A, 4).
+-4.0 ha(A) :- chol(A, 3).
+4.0 ha(A) :- !.
+```
+
+Train with advice using:
+
+`java -jar v1-0.jar -l -train train/ -target ha -advicePath "advice.txt" -trees 3`
+
+Test with:
+
+`java -jar v1-0.jar -i -model train/models/ -test test/ -target ha -trees 3`
 
 [Table of Contents](#table-of-contents) - [BoostSRL Wiki](Home)
+
+---
 
 ### References
 
