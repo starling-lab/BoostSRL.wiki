@@ -122,7 +122,7 @@ adviceFile.txt:
 
 Train with advice using:
 
-`java -jar v1-0.jar -l -train train/ -target ha -advicePath "advice.txt" -trees 3`
+`java -jar v1-0.jar -l -train train/ -target ha -adviceFile "advice.txt" -trees 3`
 
 Test with:
 
