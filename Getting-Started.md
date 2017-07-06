@@ -244,7 +244,7 @@ _Technically_ we're querying a model for an answer here, but we'll call it the t
   father(jane,elizabeth).
   ```
 
-3. Run the testing command from the `FatherTest` directory:
+3. Run the testing command from the `Father` directory:
   
   `java -jar BoostSRL.jar -i -model train/models -test test/ -target father -trees 10`
   
