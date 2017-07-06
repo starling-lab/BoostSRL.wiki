@@ -178,7 +178,7 @@ First it finds parentOf(A,B):
 
 _"fathers are parents"_
 
-![first learned tree, showing that fathers are probably parents](https://github.com/boost-starai/BoostSRL-Misc/blob/master/Images/WILLTreeFor_fatherOf0.png "first learned tree, showing that fathers are probably parents")
+![first learned tree, showing that fathers have children](https://github.com/boost-starai/BoostSRL-Misc/blob/master/Images/WILLTreeFor_fatherOf1.png "first learned tree, showing that fathers have children")
 
 Next, if the person is male, they are also more likely to be a father:
 
@@ -190,7 +190,7 @@ Each tree builds on the error of the previous tree. By combining the trees the m
 
 ![trees one through ten, combined](https://github.com/boost-starai/BoostSRL-Misc/blob/master/Images/CombinedTreesfatherOf.png "trees one through ten, combined")
 
-This tree shows that father(D,E) is most likely to be true when _D_ is the parent of _E_, and _D_ is also male.
+This tree shows that a male father _E_ is the parent of child _D_. Alternatively, the person is also the father to his child's siblings.
 
 [Table of Contents](#table-of-contents) - [BoostSRL Wiki](Home)
 
