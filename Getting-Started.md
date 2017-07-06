@@ -174,7 +174,7 @@ Enter the directory and run the jar file to train the model.
 
 `java -jar BoostSRL.jar -l -combine -train train/ -target father -trees 10`
 
-First it finds parentOf(A,B):
+First it finds childof(B,A):
 
 _"fathers are parents"_
 
