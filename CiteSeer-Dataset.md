@@ -62,7 +62,7 @@ Download: [CiteSeer.zip](https://github.com/boost-starai/BoostSRL-Misc/blob/mast
 
 4. Inference:
   
-  * `java -jar BoostSRL.jar -i -test test/ -models train/models/ -target infield_fauthor,infield_ftitle,infield_fvenue -trees 10`
+  * `java -jar BoostSRL.jar -i -test test/ -model train/models/ -target infield_fauthor,infield_ftitle,infield_fvenue -trees 10`
 
 **Windows:**
 
