@@ -95,7 +95,7 @@ Download: [Toy-Cancer.zip](https://github.com/boost-starai/BoostSRL-Misc/blob/ma
 
 4. Inference:
   
-  * `java -jar BoostSRL.jar -i -test test/ -models train/models/ -target cancer -trees 10`
+  * `java -jar BoostSRL.jar -i -test test/ -model train/models/ -target cancer -trees 10`
 
 **Windows:**
 
