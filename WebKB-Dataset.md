@@ -61,7 +61,7 @@ Download: [WebKB.zip](https://github.com/boost-starai/BoostSRL-Misc/blob/master/
 
 4. Inference:
   
-  * `java -jar BoostSRL.jar -i -test test/ -models train/models/ -target faculty -trees 10`
+  * `java -jar BoostSRL.jar -i -test test/ -model train/models/ -target faculty -trees 10`
 
 **Windows:**
 
