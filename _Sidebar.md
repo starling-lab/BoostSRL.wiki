@@ -19,8 +19,8 @@
   5. [Learning with Advice](Knowledge-based-Probabilistic-Logic-Learning)
   6. [Approximate Counting](Approximate-Counting)
   7. One-class Classification (coming soon)
-  8. [Discretization of Continuous Valued Attributes](wiki/Discretization-of-Continuous-Valued-Attributes)
-  9. [Relational Random Walks](wiki/Relational-Random-Walks)
+  8. [Discretization of Continuous Valued Attributes](Discretization-of-Continuous-Valued-Attributes)
+  9. [Relational Random Walks](Relational-Random-Walks)
 
 **Datasets**
   1. [IMDB](IMDB-Dataset)
