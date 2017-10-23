@@ -32,5 +32,5 @@ Sriraam Natarajan, Tushar Khot, Kristian Kersting and Jude Shavlik, Boosted Stat
   6. [Toy Cancer](wiki/Toy-Cancer-Dataset)
   7. [Boston Housing](wiki/Boston-Housing-Dataset)
 
-**Applications of BoostSRL:**
+**Applications of BoostSRL**
   1. Natural Language Processing
