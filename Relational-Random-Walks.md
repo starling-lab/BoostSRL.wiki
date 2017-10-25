@@ -1,12 +1,21 @@
-Lifted Relational Random Walks
+## Lifted Relational Random Walks
 
-**Introduction**:
+by: Navdeep Kaur
 
- Schema of relational data can often be represented as a lifted graph where the nodes of the graph represent entity types and edges of the graph represent relations existing between two entities that it is connecting. A random walk on such graph may result in exploration of some interesting structure present in the relational schema. For e.g. the following random walk can be interpreted as a person taught a course that has a courseLevel of levelid:
+### Table of Contents:
 
-Consider the random walk: personid->taught->courseid->courseLevel->levelid
+1. [Introduction](#introduction)
+2. [Parameters]
 
-The above random walk can be converted into clausal form as: 
+---
+
+### Introduction
+
+Schema of relational data can often be represented as a lifted graph where the nodes of the graph represent entity types and edges of the graph represent relations existing between two entities that it is connecting. A random walk on such graph may result in exploration of some interesting structure present in the relational schema. For example, the following random walk can be interpreted as a person taught a course that has a `courseLevel` of `levelid`:
+
+Consider the random walk: `personid->taught->courseid->courseLevel->levelid`
+
+The above random walk can be converted into clausal form as:
 
 taught(personid,courseid) ᴧ  courseLevel(courseid,levelid)
 
