@@ -35,7 +35,7 @@ Convert the lifted random walks in clausal form above and save them in `./train/
 
 The name of the output file (*advisedByTree0.tree*) should always be *targetPredicate* name followed by *Tree0.tree*. The third argument of the `advisedBy` predicate is the regression value of MLN-Boost. It can be set to any real number for executing grounded random walks.
 
-Refer to our tutorial on [Lifted Random Walks](wiki/Lifted-Relational-Random-Walks) to generate the lifted random walks.
+Refer to our tutorial on [Lifted Relational Random Walks](wiki/Lifted-Relational-Random-Walks) to generate the lifted random walks.
 
 ### Facts File
 
