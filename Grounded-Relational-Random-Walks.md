@@ -33,7 +33,7 @@ We are inferring the target relation `advisedBy(personid1,personid2)` by convert
 
 Convert the lifted random walks in clausal form above and save them in `./train/models/bRDNs/Trees/advisedByTree0.tree`
 
-The name of the output file should be *targetPredicate* name followed by *Tree0.tree*. The third argument of the `advisedBy` predicate is the regression value of MLN-Boost. It can be set to any real number for executing grounded random walks.
+The name of the output file (*advisedByTree0.tree*) should always be *targetPredicate* name followed by *Tree0.tree*. The third argument of the `advisedBy` predicate is the regression value of MLN-Boost. It can be set to any real number for executing grounded random walks.
 
 Refer to our tutorial on [Lifted Random Walks](wiki/Lifted-Relational-Random-Walks) to generate the lifted random walks.
 
