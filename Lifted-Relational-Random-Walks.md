@@ -15,7 +15,7 @@ by: Navdeep Kaur
 
 ### Overview
 
-*"Lifted Relational Random Walks"* has been integrated into BoostSRL to obtain potentially interesting structures in relational domains. Relational data schema can often be represented as a lifted graph where the nodes represent entity types and edges represent relations between two entities. A random walk on such graph may result in exploration of some interesting structure present in the relational schema. For example, the following random walk can be interpreted as a person taught a course that has a `courseLevel` of `levelid`:
+*"Lifted Relational Random Walks"* has been integrated into BoostSRL to obtain random walks in relational domains. Relational data schema can often be represented as a lifted graph where the nodes represent entity types and edges represent relations between two entities. A random walk on such graph may result in exploration of some interesting structure present in the relational schema. For example, the following random walk can be interpreted as a person taught a course that has a `courseLevel` of `levelid`:
 
 Consider the random walk: `personid -> taught -> courseid -> courseLevel -> levelid`
 
