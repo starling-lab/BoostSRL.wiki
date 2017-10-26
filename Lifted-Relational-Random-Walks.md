@@ -41,7 +41,7 @@ As shown above the following flags need to be set:
 
 ### Input File
  
-The input file will consist of the schema of the relational dataset. An example of schema to be input to the system is shown as follows:
+The input file ('facts.txt') will consist of the schema of the relational dataset. An example of schema to be input to the system is shown as follows:
 
 ```
 courseLevel(courseid,levelid)|NoBF
