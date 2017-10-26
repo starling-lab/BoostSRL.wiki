@@ -29,7 +29,7 @@ Random Walks can be obtained by running the following command in BoostSRL:
 
 As shown above the following flags need to be set:
 
- * `-rw`: Perform relational random walks.
+ * `-rw`: Perform lifted relational random walks.
 
  * `-startentity`: Set the entity type from which the random walk should always start (e.g. _personid_ in the above example).
 
