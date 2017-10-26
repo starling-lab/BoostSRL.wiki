@@ -20,7 +20,8 @@
   6. [Approximate Counting](Approximate-Counting)
   7. One-class Classification (coming soon)
   8. [Discretization of Continuous Valued Attributes](Discretization-of-Continuous-Valued-Attributes)
-  9. [Relational Random Walks](Relational-Random-Walks)
+  9. [Lifted Relational Random Walks](Lifted-Relational-Random-Walks)
+  10. [Grounded Relational Random Walks](Grounded-Relational-Random-Walks)
 
 **Datasets**
   1. [IMDB](IMDB-Dataset)
