@@ -21,7 +21,8 @@ Sriraam Natarajan, Tushar Khot, Kristian Kersting and Jude Shavlik, Boosted Stat
   6. [Approximate Counting](wiki/Approximate-Counting)
   7. One-class Classification (coming soon)
   8. [Discretization of Continuous Valued Attributes](wiki/Discretization-of-Continuous-Valued-Attributes)
-  9. [Relational Random Walks](wiki/Relational-Random-Walks)
+  9. [Lifted Relational Random Walks](wiki/Lifted-Relational-Random-Walks)
+  10. [Grounded Relational Random Walks](wiki/Grounded-Relational-Random-Walks)
 
 **Datasets**
   1. [IMDB](wiki/IMDB-Dataset)
