@@ -27,7 +27,7 @@ Suppose we are provided with a lifted random walk as follows:
 
 [IMAGE]
 
-We are inferring the target relation `advisedBy(personid1,personid2).` By converting it into a clausal form that is acceptable to MLN-Boost inference.
+We are inferring the target relation `advisedBy(personid1,personid2)` by converting it into a clausal form that is acceptable to MLN-Boost inference.
 
 `( advisedBy(A,B,0) :- SamePerson(A, C), isa(C, D), _isa(D,E), tempAdvisedBy(E, B), !).`
 
