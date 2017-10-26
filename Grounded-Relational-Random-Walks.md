@@ -25,7 +25,7 @@ This idea is now extended to grounded random walks from the given lifted random 
 
 Suppose we are provided with a lifted random walk as follows:
 
-[IMAGE]
+![PersonID1 -> SamePerson -> PersonID -> IsA -> Designation -> not(isA) -> PersonID -> tempAdvisedBy -> PersonID2](https://raw.githubusercontent.com/boost-starai/BoostSRL-Misc/master/Images/liftedrandomwalkExample.png)
 
 We are inferring the target relation `advisedBy(personid1,personid2)` by converting it into a clausal form that is acceptable to MLN-Boost inference.
 
