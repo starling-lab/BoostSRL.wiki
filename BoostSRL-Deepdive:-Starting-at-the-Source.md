@@ -48,15 +48,13 @@ Example: *The type java.lang.Object cannot be resolved. It is indirectly referen
 
   <img src="https://github.com/boost-starai/BoostSRL-Misc/blob/master/Gifs/AddingJars.gif" alt="Gif showing how to add the JAR files." width="576" height="432" border=1>
 
-  1. Add the Jar files manually.
-
-    1. Select `Project > Properties`  
-    2. Find the tab on the left marked *Java Build Path*, select it.  
-    3. Find the tab on the right marked *Libraries*, then *Add JARs...*.  
-    4. Select `BoostSRL > lib` then select the JAR files.  
-	5. Select `Add Library`, `Next>`, `Workspace default JRE`, then `Finish`.  
-    5. Select *Apply and Close*.  
-	6. Clean the build by selecting `Project > Clean... > Clean`
+1. Select `Project > Properties`  
+2. Find the tab on the left marked *Java Build Path*, select it.  
+3. Find the tab on the right marked *Libraries*, then *Add JARs...*.  
+4. Select `BoostSRL > lib` then select the JAR files.  
+5. Select `Add Library`, `Next>`, `Workspace default JRE`, then `Finish`.  
+6. Select *Apply and Close*.  
+7. Clean the build by selecting `Project > Clean... > Clean`
 
 ---
 
@@ -90,6 +88,6 @@ Download the "Boston Housing Dataset"
   ```
 5. Click on the arguments tab (under the name, find *"Program arguments:"*, write:  
   ```
-  -i -reg -model "/home/Alexander.Hayes/Boston-Housing/train_boston/models/" -test "/home/Alexander.Hayes/Boston-Housing/test_boston/" -target medv -trees 10
+  -i -reg -model "/home/user/Boston-Housing/train_boston/models/" -test "/home/Alexander.Hayes/Boston-Housing/test_boston/" -target medv -trees 10
   ```
 6. Click *Run*!
