@@ -33,4 +33,4 @@
   7. [Boston Housing](Boston-Housing-Dataset)
 
 **Applications of BoostSRL**
-  1. Natural Language Processing
+  1. [Natural Language Processing](Natural-Language-Processing)
