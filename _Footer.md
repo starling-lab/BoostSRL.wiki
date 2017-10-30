@@ -1,1 +1,1 @@
-[BoostSRL Wiki](Home) | [Group Website](http://indiana.edu/~iustarai/) | [Downloads Page](https://github.com/boost-starai/BoostSRL-VersionHistory) | [Datasets](https://github.com/boost-starai/BoostSRL-Datasets)
+[BoostSRL Wiki](Home) | [Group Website](http://indiana.edu/~iustarai/) | [Downloads](https://github.com/boost-starai/BoostSRL-Misc/tree/master/VersionHistory/Version1.0) | [Datasets](https://github.com/boost-starai/BoostSRL-Misc/tree/master/Datasets)
