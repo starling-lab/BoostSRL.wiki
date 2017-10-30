@@ -5,7 +5,7 @@ Java is sometimes referenced as the *lingua franca* of computer science, but if 
 Prerequisites:
 
 * [Eclipse oxygen](https://projects.eclipse.org/releases/oxygen)
-* Java (*openjdk "1.8.0_144"* was is used here)
+* Java (*openjdk "1.8.0_144"* was used here)
 
 ---
 
