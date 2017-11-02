@@ -54,7 +54,7 @@ The facts file should contain all of the facts that would be used to ground the 
 
 `/test/test_neg.txt`
 
-The negative examples file should be left empty.
+The negative examples file can be left empty. Otherwise, the code is capable of generating random walks for negative examples too.
 
 ### Target Predicate File
 
