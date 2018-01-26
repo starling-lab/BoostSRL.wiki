@@ -33,13 +33,14 @@ Option 2: Download a zip
 
 For this tutorial we use Eclipse oxygen.
 
-  <img src="https://github.com/boost-starai/BoostSRL-Misc/blob/master/Gifs/ImportToEclipse.gif" alt="Gif showing how to import the source code into Eclipse." width="576" height="432" border=1>
+  <img src="https://github.com/boost-starai/BoostSRL-Misc/blob/master/Gifs/ImportAsMaven.gif" alt="Gif showing how to import the source code into Eclipse." width="576" height="432" border=1>
 
 1. Start Eclipse.
-2. Select `File > Import > General > Existing Projects into Workspace`.
-3. Select root directory: `BoostSRL/code/` from the download location.
+2. Select `File > Import > Maven > Existing Maven Projects`.
+3. Select root directory: `BoostSRL/` from the download location.
 4. Click `Finish`.
 
+<!--
 ### Step 3: Tweaking the build path
 
 Sometimes the build path will need the JARs and system libraries added manually, these instructions help with this.
@@ -57,7 +58,7 @@ Example: *The type java.lang.Object cannot be resolved. It is indirectly referen
 7. Clean the build by selecting `Project > Clean... > Clean`
 
 ---
-
+-->
 ## Learning a regression model
 
 Download the "Boston Housing Dataset"
