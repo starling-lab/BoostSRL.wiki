@@ -99,3 +99,39 @@ Download the "Boston Housing Dataset"
   -i -reg -model "/home/user/Boston-Housing/train_boston/models/" -test "/home/user/Boston-Housing/test_boston/" -target medv -trees 10
   ```
 6. Click *Run*!
+
+---
+
+## Learning a Relational Dependency Network for Classification
+
+Download the "UW-CSE" Dataset.
+
+1. Navigate to `Run > Run Configurations`.
+2. Right-click "Java Application" and click *"New"*.
+3. Name it `Classification_Learning`
+4. Under *"Main class:"*, write:  
+  ```
+  edu.wisc.cs.will.Boosting.RDN.RunBoostedRDN
+  ```
+5. Click on the arguments tab (under the name), find *"Program arguments:"*, write:  
+  ```
+  -l -train "/home/user/UW-CSE/train/" -target advisedby -trees 10
+  ```
+6. Click *Run*!
+
+---
+
+## Classification Inference with the RDN
+
+1. Navigate to `Run > Run Configurations`.
+2. Right-click "Java Application" and click *"New"*.
+3. Name it `Classification_Inference`
+4. Under *"Main class:"*, write:  
+  ```
+  edu.wisc.cs.will.Boosting.Regression.RunBoostedRegressionTrees
+  ```
+5. Click on the arguments tab (under the name, find *"Program arguments:"*, write:  
+  ```
+  -i -reg -model "/home/user/Boston-Housing/train_boston/models/" -test "/home/user/Boston-Housing/test_boston/" -target medv -trees 10
+  ```
+6. Click *Run*!
