@@ -40,6 +40,13 @@ For this tutorial we use Eclipse oxygen.
 3. Select root directory: `BoostSRL/` from the download location.
 4. Click `Finish`.
 
+### Step 3: Tweaking the Build Path
+
+If you run into errors along the lines of "could not find main class", try some of the following steps:
+
+1. Restart Eclipse
+2. Set `src/` as the source directory: on the Project Explorer, right click `src/`, then go to `Build Path > Use as Source Folder`
+
 <!--
 ### Step 3: Tweaking the build path
 
