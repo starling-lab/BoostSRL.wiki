@@ -132,6 +132,6 @@ Download the "UW-CSE" Dataset.
   ```
 5. Click on the arguments tab (under the name, find *"Program arguments:"*, write:  
   ```
-  -i -reg -model "/home/user/Boston-Housing/train_boston/models/" -test "/home/user/Boston-Housing/test_boston/" -target medv -trees 10
+  -i -reg -model "/home/user/UW-CSE/train/models/" -test "/home/user/UW-CSE/test/" -target advisedby -trees 10
   ```
 6. Click *Run*!
